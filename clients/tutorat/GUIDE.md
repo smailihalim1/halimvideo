@@ -11,5 +11,7 @@ teal #087F78, Inter, light grey #F4F4F5, white cards, green #16A34A for correct,
 - Questions only from the platform; don't invent, don't claim an exam source; say when the platform's key is disputed.
 - Public comments on the platform are posted only after the user approves the drafts.
 
+- Lessons (3D clay, tutorat-3d-lesson): captions from the user's SRT; French and Darija never share the screen; 3-4 words, word-by-word slide up + blur; show look options before a new 3D look; plan approved before building.
+
 ## Series
 See series/*.json (`python -m halimvideo clients --series`).

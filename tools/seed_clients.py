@@ -41,8 +41,8 @@ series(T, "exam-walkthrough", "Past-exam walkthrough", "A real past exam explain
        "quiz-countdown", "planned")
 series(T, "ui-showcase", "Platform UI showcase", "Features on a real phone/laptop mockup (QCM, cours PDF, examens blancs, classement, chat) with a CTA",
        "quiz-countdown", "planned", uses=["reanimate (copy a UI motion)", "registry: device-frame-stage, screen-flow-carousel"])
-series(T, "lesson-explainer", "Clinical lesson explainer + VO", "Clinical-years topic explained with diagrams, key points and a voiceover, 45-90 s",
-       "sky-canvas", "planned")
+series(T, "lesson-explainer", "Clinical / first-aid lesson (3D clay)", "User's Darija voice, French step titles, one 3D clay object per step + flat animated assets, word-by-word captions",
+       "tutorat-3d-lesson", "ready", length_s=61, generator="templates/tutorat-3d-lesson/generator/gen_lesson.py", example="Exports/tutorat_rcp_lesson_3d.mp4")
 series(T, "clinical-case-quiz", "Clinical case quiz", "Patient case (history, exam, labs) -> question -> timer -> answer -> explanation",
        "quiz-countdown", "planned")
 series(T, "pdf-highlights", "Course PDF highlights", "Pages from the platform's PDF courses with zooms, highlights and annotations",
@@ -59,6 +59,7 @@ teal #087F78, Inter, light grey #F4F4F5, white cards, green #16A34A for correct,
 - UI text in French like the platform; hooks may be English (female Kokoro af_heart) or another language the user picks.
 - Questions only from the platform; don't invent, don't claim an exam source; say when the platform's key is disputed.
 - Public comments on the platform are posted only after the user approves the drafts.
+- Lessons (3D clay, tutorat-3d-lesson): captions from the user's SRT; French and Darija never share the screen; 3-4 words, word-by-word slide up + blur; show look options before a new 3D look; plan approved before building.
 
 ## Series
 See series/*.json (`python -m halimvideo clients --series`).

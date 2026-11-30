@@ -1,8 +1,11 @@
 {
   "id": "lesson-explainer",
   "client": "tutorat",
-  "name": "Clinical lesson explainer + VO",
-  "summary": "Clinical-years topic explained with diagrams, key points and a voiceover, 45-90 s",
-  "style": "sky-canvas",
-  "status": "planned"
+  "name": "Clinical / first-aid lesson (3D clay)",
+  "summary": "User's Darija voice, French step titles, one 3D clay object per step + flat animated assets, word-by-word captions",
+  "style": "tutorat-3d-lesson",
+  "status": "ready",
+  "generator": "templates/tutorat-3d-lesson/generator/gen_lesson.py",
+  "example": "Exports/tutorat_rcp_lesson_3d.mp4",
+  "length_s": 61
 }
