@@ -1,0 +1,9 @@
+{
+  "id": "intro",
+  "client": "halim",
+  "name": "Personal intro",
+  "summary": "1:1 recreation of a reference intro with Halim's name and footage",
+  "style": "signal-board",
+  "status": "ready",
+  "example": "Projects/halim-reel-clone"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "halimvideo",
+  "version": "0.2.0",
+  "description": "Short-form vertical video studio organised by client -> series -> style: quiz reels, exam modes, platform UI showcases, lesson explainers, talking-head and voiceover reels, motion graphics and copy-a-reference styles, built with HyperFrames, Whisper, Demucs and FFmpeg; includes reanimate for copying UI motion.",
+  "author": {
+    "name": "Halim Smaili"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "reels",
+    "shorts",
+    "captions",
+    "motion-graphics",
+    "hyperframes",
+    "arabic",
+    "darija",
+    "quiz",
+    "medical-education",
+    "clients",
+    "reanimate"
+  ]
+}

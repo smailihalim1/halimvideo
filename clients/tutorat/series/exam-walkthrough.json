@@ -1,0 +1,8 @@
+{
+  "id": "exam-walkthrough",
+  "client": "tutorat",
+  "name": "Past-exam walkthrough",
+  "summary": "A real past exam explained question by question with the correction (source must be named by the user)",
+  "style": "quiz-countdown",
+  "status": "planned"
+}

@@ -1,0 +1,415 @@
+<title>Signal Board Brand Sheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Readex+Pro:wght@300..700&family=Lalezar&family=Martian+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a spec sheet on the brand's own canvas. Sections stack; values sit in mono so they read as checkable numbers. Single light look on purpose: this page shows the video's canvas. */
+:root {
+  --canvas: #F2F3EE;
+  --dots: #CDD2C6;
+  --ink: #141A17;
+  --muted: #5E655F;
+  --card: #FFFFFF;
+  --accent: #E8501C;
+  --accent-deep: #BF3D0D;
+  --mint: #9FEBD0;
+  --line: #DADDD3;
+  --ref-violet: #5137E8;
+  --ref-lime: #CCEC48;
+  --ref-blue: #3870E4;
+  --ref-navy: #0D161E;
+  --f-display: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "Readex Pro", "Segoe UI", system-ui, sans-serif;
+  --f-ar-accent: "Lalezar", "Readex Pro", system-ui, sans-serif;
+  --f-mono: "Martian Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--canvas);
+  background-image: radial-gradient(var(--dots) 1.1px, transparent 1.3px);
+  background-size: 22px 22px;
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 15px;
+  line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 80px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(38px, 7vw, 72px); font-weight: 800; line-height: .95; letter-spacing: -.02em; }
+h1 .acc { color: var(--accent); font-stretch: 75%; display: block; }
+h2 { font-size: 28px; font-weight: 800; letter-spacing: -.01em; }
+h3 { font-size: 17px; font-weight: 700; }
+p { margin: 0; max-width: 68ch; }
+.mono, code { font-family: var(--f-mono); font-size: .82em; }
+.label { font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+section { display: flex; flex-direction: column; gap: 18px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; border-top: 2px solid var(--ink); padding-top: 14px; }
+.panel { background: var(--card); border: 2px solid var(--ink); border-radius: 16px; box-shadow: 6px 6px 0 var(--ink); padding: 20px; min-width: 0; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; }
+.status { font-family: var(--f-mono); font-size: 12px; background: var(--mint); border: 2px solid var(--ink); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
+.lede { font-size: 17px; }
+
+/* tables */
+.tbl-wrap { overflow-x: auto; background: var(--card); border: 2px solid var(--ink); border-radius: 16px; box-shadow: 6px 6px 0 var(--ink); }
+table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+thead th { font-family: var(--f-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: #F7F8F4; position: sticky; top: 0; }
+tbody th { font-weight: 600; width: 150px; }
+tr:last-child td, tr:last-child th { border-bottom: 0; }
+td .mono { white-space: nowrap; }
+.chip { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 1px solid rgba(0,0,0,.25); vertical-align: -1px; margin-right: 4px; }
+
+/* keep / change */
+.kc td:nth-child(2) { color: var(--muted); }
+.tag { font-family: var(--f-mono); font-size: 10.5px; padding: 2px 8px; border-radius: 999px; border: 1.5px solid var(--ink); white-space: nowrap; }
+.tag.keep { background: var(--mint); }
+.tag.change { background: var(--accent); color: #fff; border-color: var(--accent-deep); }
+.tag.drop { background: var(--card); }
+
+/* swatches */
+.swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+.sw { background: var(--card); border: 2px solid var(--ink); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.sw .fill { height: 84px; border-bottom: 2px solid var(--ink); display: flex; align-items: flex-end; padding: 8px 10px; font-family: var(--f-display); font-weight: 800; font-size: 26px; }
+.sw .meta { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+.sw .meta b { font-family: var(--f-mono); font-size: 13px; }
+.sw .meta span { color: var(--muted); font-size: 12.5px; }
+
+/* type */
+.type-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.spec { display: flex; flex-direction: column; gap: 10px; }
+.spec .sample { line-height: 1.05; overflow-wrap: anywhere; }
+.spec dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; font-size: 13px; }
+.spec dt { color: var(--muted); }
+.spec dd { margin: 0; font-family: var(--f-mono); font-size: 12px; }
+
+/* frames */
+.frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; align-items: start; }
+.frame-col { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.frame {
+  --u: calc(100cqw / 1080);
+  container-type: inline-size;
+  aspect-ratio: 9 / 16; max-width: 100%; width: 100%;
+  border: 2px solid var(--ink); border-radius: 18px; overflow: hidden; position: relative;
+  background: var(--canvas);
+  background-image: radial-gradient(var(--dots) calc(var(--u) * 3), transparent calc(var(--u) * 3.6));
+  background-size: calc(var(--u) * 40) calc(var(--u) * 40);
+}
+.frame > * { position: absolute; }
+.f-bar { left: calc(var(--u)*96); right: calc(var(--u)*96); top: calc(var(--u)*150); display: flex; gap: calc(var(--u)*10); }
+.f-bar i { flex: 1; height: calc(var(--u)*10); border-radius: calc(var(--u)*5); background: var(--dots); }
+.f-bar i.on { background: var(--accent); }
+.f-ch { left: calc(var(--u)*96); top: calc(var(--u)*190); font-family: var(--f-mono); font-size: calc(var(--u)*30); letter-spacing: .06em; color: var(--muted); }
+.f-h { left: calc(var(--u)*96); right: calc(var(--u)*96); top: calc(var(--u)*300); font-family: var(--f-display); font-weight: 800; font-size: calc(var(--u)*104); line-height: .98; letter-spacing: -.02em; color: var(--ink); }
+.f-h .acc { display: block; color: var(--accent); font-stretch: 75%; }
+.f-card { left: calc(var(--u)*120); right: calc(var(--u)*120); top: calc(var(--u)*640); background: var(--card); border: calc(var(--u)*4) solid var(--ink); border-radius: calc(var(--u)*40); box-shadow: calc(var(--u)*16) calc(var(--u)*16) 0 var(--ink); padding: calc(var(--u)*40); display: flex; flex-direction: column; gap: calc(var(--u)*22); }
+.f-row { display: flex; align-items: center; gap: calc(var(--u)*22); font-family: var(--f-display); font-weight: 700; font-size: calc(var(--u)*44); }
+.f-row b { width: calc(var(--u)*52); height: calc(var(--u)*52); border-radius: calc(var(--u)*14); border: calc(var(--u)*4) solid var(--ink); display: grid; place-items: center; font-size: calc(var(--u)*30); flex: none; }
+.f-row b.ok { background: var(--mint); }
+.f-row small { font-family: var(--f-mono); font-weight: 400; font-size: calc(var(--u)*26); color: var(--muted); margin-left: auto; }
+.f-cap { left: calc(var(--u)*96); right: calc(var(--u)*96); top: calc(var(--u)*1300); font-family: var(--f-display); font-weight: 700; font-size: calc(var(--u)*66); line-height: 1.12; color: var(--ink); }
+.f-cap .w { display: inline-block; }
+.f-cap .key { position: relative; z-index: 0; }
+.f-cap .key::after { content: ""; position: absolute; z-index: -1; left: calc(var(--u)*-6); right: calc(var(--u)*-6); bottom: calc(var(--u)*4); height: 45%; background: var(--mint); border-radius: calc(var(--u)*6); transform-origin: left; }
+.f-badge { right: calc(var(--u)*96); top: calc(var(--u)*1560); display: flex; align-items: center; gap: calc(var(--u)*16); }
+.f-badge .face { width: calc(var(--u)*112); height: calc(var(--u)*112); border-radius: calc(var(--u)*30); border: calc(var(--u)*4) solid var(--ink); background: var(--mint); display: grid; place-items: center; font-family: var(--f-display); font-weight: 800; font-size: calc(var(--u)*44); }
+.f-badge span { font-family: var(--f-mono); font-size: calc(var(--u)*26); }
+.f-safe { inset: calc(var(--u)*220) calc(var(--u)*96) calc(var(--u)*360) calc(var(--u)*96); border: calc(var(--u)*3) dashed var(--accent); border-radius: calc(var(--u)*8); opacity: 0; transition: opacity .2s; pointer-events: none; }
+.show-safe .f-safe { opacity: .9; }
+.frame.dark { background: var(--ink); background-image: none; }
+.f-dark { left: calc(var(--u)*96); right: calc(var(--u)*96); top: calc(var(--u)*760); font-family: var(--f-display); font-weight: 800; font-size: calc(var(--u)*92); line-height: 1.02; color: var(--canvas); }
+.f-dark em { font-style: normal; color: var(--mint); }
+.f-end-h { left: calc(var(--u)*96); right: calc(var(--u)*96); top: calc(var(--u)*520); font-family: var(--f-display); font-weight: 800; font-size: calc(var(--u)*84); line-height: 1; }
+.f-key { left: calc(var(--u)*96); top: calc(var(--u)*760); font-family: var(--f-mono); font-weight: 600; font-size: calc(var(--u)*96); letter-spacing: .04em; background: var(--accent); color: #fff; border: calc(var(--u)*5) solid var(--ink); border-radius: calc(var(--u)*28); box-shadow: calc(var(--u)*16) calc(var(--u)*16) 0 var(--ink); padding: calc(var(--u)*18) calc(var(--u)*44); }
+.f-sub { left: calc(var(--u)*96); top: calc(var(--u)*990); font-family: var(--f-body); font-size: calc(var(--u)*40); color: var(--muted); }
+.toggle { display: inline-flex; align-items: center; gap: 8px; font-family: var(--f-mono); font-size: 12px; cursor: pointer; user-select: none; }
+.toggle input { accent-color: var(--accent); width: 16px; height: 16px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim .f-cap .w { animation: pop 4.8s infinite both; }
+  .anim .f-cap .w:nth-child(1) { animation-delay: 0s; }
+  .anim .f-cap .w:nth-child(2) { animation-delay: .32s; }
+  .anim .f-cap .w:nth-child(3) { animation-delay: .64s; }
+  .anim .f-cap .w:nth-child(4) { animation-delay: .96s; }
+  .anim .f-cap .key::after { animation: sweep 4.8s infinite both; animation-delay: 1.1s; }
+}
+@keyframes pop { 0% { opacity: 0; transform: translateY(12%) scale(.92); } 2.5%, 80% { opacity: 1; transform: none; } 86%, 100% { opacity: 0; transform: none; } }
+@keyframes sweep { 0% { transform: scaleX(0); } 3.4%, 100% { transform: scaleX(1); } }
+
+/* motion + audio specs */
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.kv { display: grid; grid-template-columns: minmax(120px, 38%) 1fr; gap: 8px 14px; margin: 0; font-size: 13.5px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; }
+.kv dd .mono { font-size: 12px; }
+.note { font-size: 13px; color: var(--muted); }
+ol.qs { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; max-width: 72ch; }
+pre { margin: 0; overflow-x: auto; background: var(--ink); color: var(--canvas); border-radius: 14px; padding: 18px; font-family: var(--f-mono); font-size: 12px; line-height: 1.6; }
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr; }
+  .kv { grid-template-columns: 1fr; gap: 2px; }
+  .kv dd { margin-bottom: 8px; }
+}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <span class="label">Brand sheet · v1.0 · approved 14 Nov 2026</span>
+    <h1>Signal Board<span class="acc">editing style</span></h1>
+    <p class="lede">The house style for your vertical videos. It keeps what makes the three reference reels work (voiceover-led motion graphics, something new on screen every half second, one keyword marked per caption) and gives it a look of its own. Every value below is exact, so you can check it against a render.</p>
+  </div>
+  <span class="status">Approved · in use</span>
+</header>
+
+<section>
+  <div class="sec-head"><span class="label">01 · Measured</span><h2>What the three references actually do</h2></div>
+  <p class="note">Measured with FFmpeg (scene detection, EBU R128 loudness), OpenCV (feature tracking for zooms), Whisper (word timings) and pixel sampling of full-resolution frames. Font names are identified by eye, since video files don't carry font data. Ref 1 and Ref 2 are by the same creator; Ref 3 follows Ref 2's script almost line for line, in English.</p>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th></th><th>Ref 1 · DfsH90rxCvz</th><th>Ref 2 · DfTKQ7uIpGr</th><th>Ref 3 · Dfgklgzj5fw</th></tr></thead>
+    <tbody>
+      <tr><th>Length · format</th><td><span class="mono">37.6 s</span> · 1080×1920 · 30 fps</td><td><span class="mono">87.7 s</span> · 1080×1920 · 30 fps</td><td><span class="mono">74.3 s</span> · 1080×1920 · 30 fps</td></tr>
+      <tr><th>Kind of edit</th><td>One big canvas; the camera flies between cards. Talking-head clips shown inside UI, phone and chart mock-ups.</td><td>Fixed frame. Voiceover over UI motion graphics (folders, checklists, prompt cards). No face footage.</td><td>Fixed frame. Voiceover over UI mock-ups, with a receipt, price tag and countdown pinned at the bottom.</td></tr>
+      <tr><th>Hard cuts</th><td><span class="mono">0</span></td><td><span class="mono">1</span> (58.3 s, into a dark card)</td><td><span class="mono">2</span> (43.6 s into dark, 50.1 s out)</td></tr>
+      <tr><th>On-screen changes</th><td><span class="mono">48/min</span> · median gap <span class="mono">0.47 s</span> · longest hold <span class="mono">7.3 s</span> (camera still moving)</td><td><span class="mono">84/min</span> · median <span class="mono">0.60 s</span> · longest hold <span class="mono">2.5 s</span></td><td><span class="mono">55/min</span> · median <span class="mono">0.53 s</span> · longest hold <span class="mono">10.7 s</span></td></tr>
+      <tr><th>Zooms · camera</th><td><span class="mono">15</span> zoom moves, each <span class="mono">0.3–1.0 s</span>, scale change <span class="mono">10–54%</span>. One pull-back <span class="mono">27.3→29.3 s</span> to a recap board.</td><td><span class="mono">2</span> small settles (<span class="mono">5–6%</span>). Violet full-frame wipe at <span class="mono">60.5 s</span>.</td><td><span class="mono">2</span> small settles (<span class="mono">5–16%</span>).</td></tr>
+      <tr><th>Voice pace</th><td>Arabic · <span class="mono">169 wpm</span> · speech from <span class="mono">0.0 s</span></td><td>Arabic · <span class="mono">156 wpm</span> · speech from <span class="mono">0.0 s</span></td><td>English · <span class="mono">~237 wpm</span> (Whisper count, may run high) · from <span class="mono">0.0 s</span></td></tr>
+      <tr><th>Captions</th><td>Bottom, centre at <span class="mono">y≈1300</span>. 1–3 words, bold Arabic sans <span class="mono">~56 px</span>. Keyword in a lime box <span class="chip" style="background:var(--ref-lime)"></span><span class="mono">#CCEC48</span>.</td><td>Same system as Ref 1.</td><td>Top, centre at <span class="mono">y≈290</span>. Sans <span class="mono">~60 px</span>, words blur in grey <span class="mono">#888888</span> then go black <span class="mono">#000000</span>. Keyword in a pale-blue box <span class="mono">#E0E8F8</span> or swapped to italic serif.</td></tr>
+      <tr><th>Headline type</th><td>Bold Arabic sans in ink, then a second line in violet Naskh / italic serif. Small labels in a Plex-Mono-style mono.</td><td>Same as Ref 1.</td><td>Grotesk sans, italic serif for accent words, mono for the receipt.</td></tr>
+      <tr><th>Colors (sampled)</th><td>Canvas <span class="mono">#FCFCFC</span> with line grid <span class="mono">#ECECEC</span>. Ink <span class="chip" style="background:var(--ref-navy)"></span><span class="mono">#0C131A</span>. Violet <span class="chip" style="background:var(--ref-violet)"></span><span class="mono">#5137E8</span>/<span class="mono">#7058F0</span>. Lime <span class="mono">#CCEC48</span>.</td><td>Same palette. Mean saturation <span class="mono">11/255</span>.</td><td>Canvas <span class="mono">#FCFCFC</span>, ink <span class="mono">#000000</span>, blue <span class="chip" style="background:var(--ref-blue)"></span><span class="mono">#3870E4</span>, receipt cream <span class="mono">#FCF8F4</span>, tag <span class="mono">#F8F0D8</span>, timer <span class="mono">#101C18</span>. Mean saturation <span class="mono">5/255</span>.</td></tr>
+      <tr><th>Recurring parts</th><td>Round cartoon avatar bottom-left, section pill top-right, dashed progress top-left.</td><td>Same, plus a numbered checklist (<span class="mono">4/5</span>).</td><td>Avatar bottom-left, running receipt + countdown timer + price tag.</td></tr>
+      <tr><th>Dark beat</th><td><span class="mono">26–28 s</span>, navy card, one line.</td><td><span class="mono">58.3–60.5 s</span>, navy card, then violet wipe.</td><td><span class="mono">43.6–50.1 s</span>, near-black, the core message.</td></tr>
+      <tr><th>Music</th><td>Continuous, bass-heavy bed under the voice. No steady beat (pulse strength <span class="mono">0.11</span>).</td><td>Same kind of bed (pulse <span class="mono">0.05</span>).</td><td>Lighter bed with a steady pulse, about <span class="mono">158 BPM</span> (strength <span class="mono">0.18</span>).</td></tr>
+      <tr><th>Sound effects</th><td><span class="mono">13</span> sharp sounds outside speech (<span class="mono">≈21/min</span>), lined up with card arrivals.</td><td><span class="mono">23</span> (<span class="mono">≈16/min</span>), clustered on list items and the wipe.</td><td><span class="mono">4</span> (<span class="mono">≈3/min</span>).</td></tr>
+      <tr><th>Loudness</th><td><span class="mono">−14.1 LUFS</span> · peak <span class="mono">−1.0 dBTP</span> · LRA <span class="mono">1.5 LU</span></td><td><span class="mono">−14.1 LUFS</span> · peak <span class="mono">0.0 dBTP</span> · LRA <span class="mono">3.1 LU</span></td><td><span class="mono">−14.1 LUFS</span> · peak <span class="mono">−0.1 dBTP</span> · LRA <span class="mono">2.1 LU</span></td></tr>
+      <tr><th>Ending</th><td>"Comment STYLE" card with handle and follow button.</td><td>"Comment EDITOR" card.</td><td>"Comment EDITOR" code box, receipt totals to $0.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">02 · Kept and changed</span><h2>What I kept, what I changed</h2></div>
+  <p class="note">The rule: keep a reference idea only if it does a job (holds attention, explains, or makes it easy to act). Then give it a different shape, color and type, so a viewer who knows those creators would not mistake your video for theirs.</p>
+  <div class="tbl-wrap">
+  <table class="kc">
+    <thead><tr><th>Idea</th><th>In the references</th><th>In your style</th><th></th></tr></thead>
+    <tbody>
+      <tr><th>Light canvas, voiceover-led graphics</th><td>Pure white <span class="mono">#FCFCFC</span>, square line grid</td><td>Sage-grey <span class="mono">#F2F3EE</span> with a dot grid (<span class="mono">6 px</span> dots every <span class="mono">40 px</span>)</td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>Two-part headline</th><td>Ink line, then a violet italic serif / Naskh line</td><td>Ink line, then the same family set condensed in signal orange. Arabic accent in Lalezar.</td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>One keyword marked per caption</th><td>Lime or pale-blue box behind the word</td><td>Mint marker stroke under the lower 45% of the word, drawn left to right</td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>Captions synced to each word</th><td>Centred, bottom or top; grey preview words; blur-in</td><td>Left-aligned block (right-aligned for Arabic) in the lower third. Words pop in when spoken; nothing shown early.</td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>Something new every half second</th><td>Median gap <span class="mono">0.47–0.60 s</span></td><td>Median gap <span class="mono">0.5–0.7 s</span>, never a still frame over <span class="mono">2.5 s</span></td><td><span class="tag keep">kept</span></td></tr>
+      <tr><th>Numbered chapters with progress</th><td>Violet pill top-right, dashes top-left</td><td>Full-width segmented bar at the top, chapter label in mono underneath</td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>Host always on screen</th><td>Round cartoon avatar, bottom-left</td><td>Rounded-square badge with your photo or logo, bottom-right, handle beside it</td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>UI mock-up cards</th><td>White, soft blurred shadow, thin grey border</td><td>White, <span class="mono">4 px</span> ink outline, hard <span class="mono">16 px</span> offset shadow, radius <span class="mono">40 px</span></td><td><span class="tag change">changed look</span></td></tr>
+      <tr><th>Camera moving between cards</th><td>Ref 1: free flight, 15 zooms in 38 s</td><td>Chapters sit side by side on one board. The board slides one screen per chapter, pushes in slowly inside a chapter, and pulls back once for the recap.</td><td><span class="tag change">calmer version</span></td></tr>
+      <tr><th>One dark beat for the key line</th><td>Navy or black card, 2–6 s</td><td>Ink card <span class="mono">#141A17</span>, key words in mint, <span class="mono">1.6–2.5 s</span>, once per video</td><td><span class="tag keep">kept</span></td></tr>
+      <tr><th>Receipt, price tag, countdown</th><td>Ref 3's running widget</td><td>Not used. Too specific to that creator. The chapter bar already shows progress.</td><td><span class="tag drop">dropped</span></td></tr>
+      <tr><th>Music bed + UI sounds</th><td>Bass-heavy pad; 3–21 sharp sounds a minute</td><td>Light plucked bed at <span class="mono">96–104 BPM</span>, nothing below <span class="mono">80 Hz</span>; soft wooden ticks, <span class="mono">10–14/min</span></td><td><span class="tag change">changed sound</span></td></tr>
+      <tr><th>Loudness</th><td><span class="mono">−14 LUFS</span>; two of three peak at <span class="mono">0.0</span>/<span class="mono">−0.1 dBTP</span></td><td><span class="mono">−14 LUFS</span>, peak capped at <span class="mono">−1.0 dBTP</span> so Instagram's re-encode doesn't clip</td><td><span class="tag keep">kept, safer</span></td></tr>
+      <tr><th>"Comment a word" ending</th><td>Lime keyword box + follow pill</td><td>Orange keyword tile with offset shadow, one line of what they'll get</td><td><span class="tag change">changed look</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">03 · Preview</span><h2>Three frames in the new style</h2></div>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+    <p class="note">Drawn at true 1080×1920 proportions. The caption on the first frame plays its word timing on a loop.</p>
+    <label class="toggle" for="safe"><input type="checkbox" id="safe"> Show safe zone</label>
+  </div>
+  <div class="frames" id="frames">
+    <div class="frame-col">
+      <div class="frame anim" role="img" aria-label="Chapter frame: progress bar, headline, checklist card, caption and host badge">
+        <div class="f-bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="f-ch">CH 02 / 05 · TOOLS</div>
+        <div class="f-h">Five tools.<span class="acc">Each one has a job.</span></div>
+        <div class="f-card">
+          <div class="f-row"><b class="ok">✓</b>Remotion<small>builds</small></div>
+          <div class="f-row"><b class="ok">✓</b>FFmpeg<small>cuts</small></div>
+          <div class="f-row"><b class="ok">✓</b>Whisper<small>captions</small></div>
+          <div class="f-row"><b>4</b>yt-dlp<small>refs</small></div>
+        </div>
+        <div class="f-cap"><span class="w">and</span> <span class="w">Whisper</span> <span class="w key">writes</span> <span class="w">captions</span></div>
+        <div class="f-badge"><span>@yourhandle</span><div class="face">Y</div></div>
+        <div class="f-safe"></div>
+      </div>
+      <span class="label">Chapter frame</span>
+    </div>
+    <div class="frame-col">
+      <div class="frame dark" role="img" aria-label="Dark beat frame with the key line">
+        <div class="f-dark">The tools do the work.<br><em>Your taste</em> makes it yours.</div>
+        <div class="f-safe"></div>
+      </div>
+      <span class="label">Dark beat · once per video</span>
+    </div>
+    <div class="frame-col">
+      <div class="frame" role="img" aria-label="End card with the comment keyword">
+        <div class="f-bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <div class="f-end-h">Comment this word</div>
+        <div class="f-key">EDITOR</div>
+        <div class="f-sub">and I'll send you the three prompts.</div>
+        <div class="f-badge"><span>@yourhandle</span><div class="face">Y</div></div>
+        <div class="f-safe"></div>
+      </div>
+      <span class="label">End card · last 3.5 s</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">04 · Color</span><h2>Palette</h2></div>
+  <div class="swatches">
+    <div class="sw"><div class="fill" style="background:#F2F3EE">Aa</div><div class="meta"><b>#F2F3EE</b>Canvas<span>Every light frame. Ink on it: 15.8 : 1</span></div></div>
+    <div class="sw"><div class="fill" style="background:#CDD2C6">··</div><div class="meta"><b>#CDD2C6</b>Dot grid<span>6 px dots, 40 px pitch. Inactive progress segments.</span></div></div>
+    <div class="sw"><div class="fill" style="background:#141A17;color:#F2F3EE">Aa</div><div class="meta"><b>#141A17</b>Ink<span>Text, outlines, hard shadows, dark beat background.</span></div></div>
+    <div class="sw"><div class="fill" style="background:#E8501C;color:#fff">Aa</div><div class="meta"><b>#E8501C</b>Signal orange<span>Accent line, active progress, CTA tile. Text only at 72 px or larger (3.4 : 1).</span></div></div>
+    <div class="sw"><div class="fill" style="background:#BF3D0D;color:#fff">Aa</div><div class="meta"><b>#BF3D0D</b>Orange, deep<span>Orange text under 72 px (4.8 : 1 on canvas).</span></div></div>
+    <div class="sw"><div class="fill" style="background:#9FEBD0">Aa</div><div class="meta"><b>#9FEBD0</b>Mint marker<span>Keyword stroke, done-checks, key words on ink (12.8 : 1).</span></div></div>
+    <div class="sw"><div class="fill" style="background:#5E655F;color:#fff">Aa</div><div class="meta"><b>#5E655F</b>Muted<span>Chapter label, small notes (5.4 : 1).</span></div></div>
+    <div class="sw"><div class="fill" style="background:#FFFFFF">Aa</div><div class="meta"><b>#FFFFFF</b>Card<span>Mock-up cards only, never the background.</span></div></div>
+  </div>
+  <p class="note">Usage per light frame, by area: canvas ≈ 80%, card ≈ 12%, ink ≈ 6%, orange + mint ≤ 2%. The references sit at mean saturation 5–27 out of 255; target 15–30 so the orange reads as the only loud thing on screen. Violet, lime and blue from the references are not used anywhere.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">05 · Type</span><h2>Typefaces and sizes</h2></div>
+  <p class="note">All free on Google Fonts. Sizes are in pixels on the 1080 px-wide frame.</p>
+  <div class="type-grid">
+    <div class="panel spec">
+      <span class="label">Headline · Latin</span>
+      <div class="sample" style="font-family:var(--f-display);font-weight:800;font-size:44px;letter-spacing:-.02em">Five tools.<span style="display:block;color:var(--accent);font-stretch:75%">Each one has a job.</span></div>
+      <dl><dt>Face</dt><dd>Bricolage Grotesque</dd><dt>Line 1</dt><dd>800 · width 100 · 104 px · lh 0.98 · −2%</dd><dt>Line 2</dt><dd>800 · width 75 · 104 px · #E8501C</dd><dt>Max</dt><dd>2 lines each · 888 px measure</dd></dl>
+    </div>
+    <div class="panel spec">
+      <span class="label">Headline · Arabic</span>
+      <div class="sample" dir="rtl" lang="ar" style="font-family:var(--f-body);font-weight:700;font-size:40px;line-height:1.25">خمس أدوات.<span style="display:block;color:var(--accent);font-family:var(--f-ar-accent);font-weight:400">لكل وحدة شغلة.</span></div>
+      <dl><dt>Line 1</dt><dd>Readex Pro 700 · 96 px · lh 1.25</dd><dt>Line 2</dt><dd>Lalezar 400 · 100 px · #E8501C</dd><dt>Align</dt><dd>right, x = 984 px</dd></dl>
+    </div>
+    <div class="panel spec">
+      <span class="label">Captions</span>
+      <div class="sample" style="font-family:var(--f-display);font-weight:700;font-size:30px;line-height:1.12">and Whisper <span style="background:linear-gradient(transparent 55%, var(--mint) 55%)">writes</span> captions</div>
+      <dl><dt>Latin</dt><dd>Bricolage 700 · 66 px · lh 1.12</dd><dt>Arabic</dt><dd>Readex Pro 600 · 62 px · lh 1.35</dd><dt>Color</dt><dd>#141A17 · keyword stroke #9FEBD0</dd></dl>
+    </div>
+    <div class="panel spec">
+      <span class="label">Labels and numbers</span>
+      <div class="sample" style="font-family:var(--f-mono);font-size:18px;letter-spacing:.06em;color:var(--muted)">CH 02 / 05 · TOOLS<br><span style="color:var(--ink);font-weight:600;font-size:26px;letter-spacing:0">4 / 5 · 0:58</span></div>
+      <dl><dt>Face</dt><dd>Martian Mono 400 / 600</dd><dt>Chapter label</dt><dd>30 px · +6% · uppercase · #5E655F</dd><dt>Big numbers</dt><dd>600 · 96–180 px · tabular</dd></dl>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">06 · Layout and captions</span><h2>Where things go</h2></div>
+  <div class="two">
+    <div class="panel"><dl class="kv">
+      <dt>Frame</dt><dd><span class="mono">1080 × 1920 · 30 fps · H.264 · yuv420p</span></dd>
+      <dt>Safe zone</dt><dd><span class="mono">x 96–984 · y 220–1560</span>. Instagram's buttons and caption cover the rest.</dd>
+      <dt>Progress bar</dt><dd><span class="mono">y 150</span>, <span class="mono">10 px</span> tall, one segment per chapter, gap <span class="mono">10 px</span>, done = orange</dd>
+      <dt>Chapter label</dt><dd><span class="mono">x 96, y 190</span></dd>
+      <dt>Headline</dt><dd>Top at <span class="mono">y 300</span>, left-aligned (right for Arabic)</dd>
+      <dt>Main visual</dt><dd><span class="mono">y 620–1220</span>, centred, <span class="mono">≤ 840 px</span> wide</dd>
+      <dt>Host badge</dt><dd><span class="mono">112 px</span> square, radius <span class="mono">30</span>, <span class="mono">4 px</span> ink border, right edge <span class="mono">x 984</span>, top <span class="mono">y 1560</span></dd>
+      <dt>Cards</dt><dd>White, <span class="mono">4 px</span> ink border, radius <span class="mono">40</span>, shadow <span class="mono">16 px 16 px 0 #141A17</span>, padding <span class="mono">40</span></dd>
+    </dl></div>
+    <div class="panel"><dl class="kv">
+      <dt>Caption block</dt><dd>Top at <span class="mono">y 1300</span>, <span class="mono">x 96–984</span>, max 2 lines</dd>
+      <dt>Chunk</dt><dd><span class="mono">2–4</span> words; break at a pause over <span class="mono">0.25 s</span> or punctuation</dd>
+      <dt>Word entry</dt><dd>On the spoken word's start time. Opacity 0→1, rise <span class="mono">12%</span> of size, scale <span class="mono">0.92→1</span>, <span class="mono">120 ms</span></dd>
+      <dt>Keyword</dt><dd>One per chunk at most, and only the word that carries the meaning. Mint stroke covering the lower <span class="mono">45%</span>, overhang <span class="mono">6 px</span> each side, draws in <span class="mono">160 ms</span> after the word lands</dd>
+      <dt>Chunk exit</dt><dd>Whole chunk fades <span class="mono">100 ms</span> as the next starts; no gap frame</dd>
+      <dt>Never</dt><dd>Grey preview words, blur, boxes behind words, outlines on text, all-caps captions</dd>
+      <dt>Source</dt><dd>Whisper word timings, checked by hand for names (Claude, FFmpeg, yt-dlp)</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">07 · Motion and pacing</span><h2>How it moves</h2></div>
+  <div class="two">
+    <div class="panel"><dl class="kv">
+      <dt>Element entry</dt><dd>Rise <span class="mono">40 px</span> + fade, <span class="mono">350 ms</span>, <span class="mono">cubic-bezier(.34,1.56,.64,1)</span> (slight overshoot)</dd>
+      <dt>Stagger</dt><dd><span class="mono">90 ms</span> between list items</dd>
+      <dt>Element exit</dt><dd>Fade + drop <span class="mono">20 px</span>, <span class="mono">200 ms</span>, <span class="mono">cubic-bezier(.4,0,1,1)</span></dd>
+      <dt>Chapter change</dt><dd>Board slides left <span class="mono">1080 px</span>, <span class="mono">500 ms</span>, <span class="mono">cubic-bezier(.65,0,.35,1)</span>. No wipes, no flashes.</dd>
+      <dt>Inside a chapter</dt><dd>Slow push-in, scale <span class="mono">1.00→1.04</span> over the chapter, linear</dd>
+      <dt>Recap</dt><dd>One pull-back to show all chapters, scale <span class="mono">1.00→0.38</span>, <span class="mono">1.2 s</span>, <span class="mono">cubic-bezier(.87,0,.13,1)</span></dd>
+      <dt>Footage</dt><dd>Face clips sit inside a card or phone mock-up; a punch-in of <span class="mono">+12%</span> on emphasis words, cut, no zoom ramp</dd>
+      <dt>Dark beat</dt><dd>Hard cut in and out. Words appear one at a time on the voice.</dd>
+    </dl></div>
+    <div class="panel"><dl class="kv">
+      <dt>Length</dt><dd><span class="mono">45–75 s</span></dd>
+      <dt>Hook</dt><dd>Voice starts at <span class="mono">0.0 s</span>; headline on frame 1; the payoff named in the first <span class="mono">3 s</span></dd>
+      <dt>Voice pace</dt><dd><span class="mono">165–190 wpm</span>. Cut breaths and gaps over <span class="mono">0.25 s</span></dd>
+      <dt>Chapters</dt><dd><span class="mono">3–6</span>, each <span class="mono">8–14 s</span></dd>
+      <dt>Screen changes</dt><dd>Median gap <span class="mono">0.5–0.7 s</span>; no still frame over <span class="mono">2.5 s</span> (references: 0.47–0.60 s)</dd>
+      <dt>Dark beat</dt><dd>Once, at <span class="mono">60–75%</span> of the runtime, <span class="mono">1.6–2.5 s</span></dd>
+      <dt>End card</dt><dd>Last <span class="mono">3.5 s</span>; comment keyword + one line of what they get</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">08 · Sound</span><h2>Music, effects and levels</h2></div>
+  <div class="two">
+    <div class="panel"><dl class="kv">
+      <dt>Final mix</dt><dd><span class="mono">−14 LUFS</span> integrated, true peak <span class="mono">≤ −1.0 dBTP</span>, LRA <span class="mono">≤ 4 LU</span></dd>
+      <dt>Voice</dt><dd>High-pass <span class="mono">80 Hz</span>, light compression (<span class="mono">3:1</span>), de-ess</dd>
+      <dt>Music</dt><dd>Light plucked or marimba-style bed, <span class="mono">96–104 BPM</span>, no lyrics, no heavy bass. High-pass <span class="mono">80 Hz</span>.</dd>
+      <dt>Music level</dt><dd><span class="mono">−16 dB</span> under the voice while speaking; ducks <span class="mono">4 dB</span> more on voice peaks; rises to <span class="mono">−8 dB</span> for the end card</dd>
+      <dt>Music shape</dt><dd>Drops out for the dark beat, back on the next chapter's first word</dd>
+    </dl></div>
+    <div class="panel"><dl class="kv">
+      <dt>Rate</dt><dd><span class="mono">10–14</span> effects a minute (references: 3–21)</dd>
+      <dt>Card / item in</dt><dd>Soft wooden tick, <span class="mono">≤ 80 ms</span>, peak <span class="mono">−18 dBFS</span></dd>
+      <dt>Chapter slide</dt><dd>Short air swish, <span class="mono">400 ms</span>, peak <span class="mono">−16 dBFS</span></dd>
+      <dt>Check done</dt><dd>Two-note chime (up a fifth), peak <span class="mono">−20 dBFS</span></dd>
+      <dt>Dark beat</dt><dd>Low soft thump on the cut, peak <span class="mono">−14 dBFS</span></dd>
+      <dt>Never</dt><dd>Effects on top of a stressed word; whooshes on every move; cash-register or meme sounds</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">09 · Tokens</span><h2>Values for the editing tools</h2></div>
+  <p class="note">This block gets saved with the sheet and is what Remotion and HyperFrames read when building each video.</p>
+<pre>{
+  "frame": { "w": 1080, "h": 1920, "fps": 30, "safe": [96, 220, 984, 1560] },
+  "color": { "canvas": "#F2F3EE", "dots": "#CDD2C6", "ink": "#141A17", "accent": "#E8501C",
+             "accentDeep": "#BF3D0D", "mint": "#9FEBD0", "muted": "#5E655F", "card": "#FFFFFF" },
+  "font":  { "display": "Bricolage Grotesque", "arabic": "Readex Pro", "arabicAccent": "Lalezar", "mono": "Martian Mono" },
+  "size":  { "headline": 104, "headlineAr": 96, "caption": 66, "captionAr": 62, "label": 30 },
+  "ease":  { "enter": [0.34, 1.56, 0.64, 1], "exit": [0.4, 0, 1, 1], "slide": [0.65, 0, 0.35, 1], "pull": [0.87, 0, 0.13, 1] },
+  "ms":    { "enter": 350, "stagger": 90, "exit": 200, "slide": 500, "word": 120, "marker": 160 },
+  "pace":  { "wpm": [165, 190], "medianChange": [0.5, 0.7], "maxHold": 2.5, "length": [45, 75] },
+  "audio": { "lufs": -14, "truePeak": -1.0, "musicUnderVoiceDb": -16, "sfxPerMin": [10, 14] }
+}</pre>
+</section>
+
+<section>
+  <div class="sec-head"><span class="label">10 · Still open</span><h2>Two details to fill in</h2></div>
+  <ol class="qs">
+    <li><b>Language.</b> Both Arabic and English are set up. Each video follows the language of its voiceover until you pick a default.</li>
+    <li><b>Handle and badge.</b> Shows <span class="mono">@yourhandle</span> and a plain mint tile until you send your handle and a photo or logo.</li>
+  </ol>
+</section>
+
+</div>
+
+<script>
+  (function () {
+    var box = document.getElementById('safe');
+    var frames = document.getElementById('frames');
+    box.addEventListener('change', function () { frames.classList.toggle('show-safe', box.checked); });
+  })();
+</script>

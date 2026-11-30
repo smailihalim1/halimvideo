@@ -1,0 +1,22 @@
+[project]
+name = "halimvideo"
+version = "0.1.0"
+description = "Library + CLI behind the halimvideo Claude Code plugin (short-form video editing)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "soundfile", "Pillow"]
+
+[project.optional-dependencies]
+speech = ["faster-whisper", "ctranslate2==4.6.0", "setuptools<80"]
+voice = ["demucs"]
+studio-voice = ["nara-wpe"]
+dev = ["pytest"]
+
+[project.scripts]
+halimvideo = "halimvideo.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["halimvideo", "halimvideo.mg"]

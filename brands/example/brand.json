@@ -1,0 +1,14 @@
+{
+  "name": "example",
+  "handle": "@yourhandle",
+  "language": {"spoken": "English", "whisper": "en", "caption_text_from": "the user's script if given, else Whisper"},
+  "spelling": {},
+  "voice": {"default_preset": "denoise"},
+  "sound": {"ticks": false, "tick": "", "hook": "", "key_beat_sfx": "ask", "music": "ask"},
+  "badge": {"enabled": false, "image": "badge.png"},
+  "end_card": {"enabled": false, "image": "profile.png", "label": "Follow", "seconds": 3.5, "tap": {"left": 260, "top": 1150}},
+  "captions": {"color_on_photos": "white", "color_on_paper": "ink", "word_by_word": true},
+  "safe_area": [96, 168, 936, 1330],
+  "faces": {"talking_head_use": "ask"},
+  "_doc": "Copy this folder to ~/.halimvideo/brands/<your-name>/, add badge.png / profile.png / sfx/ files, edit the values. /hv-brand does it for you."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "quiz-countdown",
+  "client": "tutorat",
+  "name": "Quiz countdown (45 s)",
+  "summary": "VO hook, 4 QCM full-screen, 3 s timer, reveal, explanation, score outro",
+  "style": "quiz-countdown",
+  "status": "ready",
+  "length_s": 45,
+  "generator": "templates/quiz-countdown/generator/gen_quiz.py",
+  "example": "Exports/tutorat_anatomy_quiz_reel_45s_v2.mp4"
+}

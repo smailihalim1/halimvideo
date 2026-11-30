@@ -1,0 +1,8 @@
+{
+  "id": "pdf-highlights",
+  "client": "tutorat",
+  "name": "Course PDF highlights",
+  "summary": "Pages from the platform's PDF courses with zooms, highlights and annotations",
+  "style": "quiz-countdown",
+  "status": "planned"
+}

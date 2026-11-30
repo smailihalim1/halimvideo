@@ -1,0 +1,8 @@
+{
+  "id": "clinical-case-quiz",
+  "client": "tutorat",
+  "name": "Clinical case quiz",
+  "summary": "Patient case (history, exam, labs) -> question -> timer -> answer -> explanation",
+  "style": "quiz-countdown",
+  "status": "planned"
+}

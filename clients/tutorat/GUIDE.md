@@ -1,0 +1,15 @@
+# Tutorat Santé Algérie
+
+Medical-education platform (médecine, médecine dentaire, pharmacie). Brand values sampled from the site's CSS:
+teal #087F78, Inter, light grey #F4F4F5, white cards, green #16A34A for correct, red #DC2626 for wrong.
+
+## Rules and corrections so far
+- Light grey background, never dark/green. Questions full-screen, no phone around them (phone only in hook/outro).
+- Timer 3 s for reels; captions slide up + blur; no whoosh; sounds = the user's camera-timer beeps, shutter, Duolingo correct.
+- The explanation card must never cover a correct answer. The cover never shows an answer.
+- UI text in French like the platform; hooks may be English (female Kokoro af_heart) or another language the user picks.
+- Questions only from the platform; don't invent, don't claim an exam source; say when the platform's key is disputed.
+- Public comments on the platform are posted only after the user approves the drafts.
+
+## Series
+See series/*.json (`python -m halimvideo clients --series`).

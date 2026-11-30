@@ -1,0 +1,14 @@
+{
+  "name": "halimvideo-marketplace",
+  "description": "halimvideo: Halim Smaili's short-form video studio for Claude Code.",
+  "owner": {
+    "name": "Halim Smaili"
+  },
+  "plugins": [
+    {
+      "name": "halimvideo",
+      "source": "./",
+      "description": "Short-form vertical video studio organised by client -> series -> style: quiz reels, exam modes, platform UI showcases, lesson explainers, talking-head and voiceover reels, motion graphics and copy-a-reference styles, built with HyperFrames, Whisper, Demucs and FFmpeg; includes reanimate for copying UI motion."
+    }
+  ]
+}

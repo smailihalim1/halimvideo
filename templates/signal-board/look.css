@@ -1,0 +1,45 @@
+    @font-face { font-family: "Bricolage Grotesque"; src: url("assets/fonts/Bricolage.ttf"); font-weight: 200 800; }
+    @font-face { font-family: "Readex Pro"; src: url("assets/fonts/ReadexPro.ttf"); font-weight: 160 700; }
+    @font-face { font-family: "Lalezar"; src: url("assets/fonts/Lalezar.ttf"); }
+    @font-face { font-family: "Martian Mono"; src: url("assets/fonts/MartianMono.ttf"); font-weight: 100 800; }
+    #root { position:absolute; inset:0; overflow:hidden; background:#F2F3EE; }
+    /* light canvas with a 6 px dot grid every 40 px */
+    #paper { position:absolute; inset:0; background-color:#F2F3EE;
+      background-image: radial-gradient(circle, #CDD2C6 3px, transparent 3.5px); background-size: 40px 40px; background-position: 20px 20px; }
+    /* cards: white, 4 px ink border, radius 40, hard offset shadow */
+    .card { position:absolute; background:#FFFFFF; border:4px solid #141A17; border-radius:40px; box-shadow:16px 16px 0 #141A17; padding:0; }
+    .card.portrait { padding:12px; } .card.illustration { border-radius:40px; }
+    .cardin { overflow:hidden; border-radius:34px; } .card.portrait .cardin { border-radius:28px; } .cardin img { width:100%; display:block; }
+    .cutw { position:absolute; } .cutw img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; }
+    .ghostimg { display:none; }
+    .fullimg { position:absolute; inset:0; width:1080px; height:1920px; object-fit:cover; }
+    .fullw { position:absolute; inset:0; z-index:2; }
+    .fullvid { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .scrim { position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,0.45) 62%, rgba(0,0,0,0.45) 72%, rgba(0,0,0,0) 80%); }
+    .darkbg { position:absolute; inset:0; background:#141A17; z-index:1; }
+    .vidw { position:absolute; } .vidcard { width:100%; display:block; border:4px solid #141A17; border-radius:40px; box-shadow:16px 16px 0 #141A17; }
+    .title { position:absolute; left:96px; right:96px; top:320px; text-align:left; font:800 104px/0.98 "Bricolage Grotesque", sans-serif;
+      letter-spacing:-0.02em; color:#141A17; display:flex; flex-direction:column; }
+    .title .ghost { opacity:0; color:#00788D; font-stretch:75%; }
+    .title.onDark { color:#FFFFFF; } .title.onDark .ghost { color:#9FEBD0; }
+    .chapnum { position:absolute; left:96px; right:96px; top:560px; text-align:center; font:600 180px/1 "Martian Mono", monospace; color:#141A17; }
+    .chartcard { position:absolute; left:140px; top:600px; width:800px; height:640px; background:#FFFFFF; border:4px solid #141A17; border-radius:40px;
+      box-shadow:16px 16px 0 #141A17; display:flex; flex-direction:column; align-items:center; padding-top:30px; }
+    .chartcard .fig { font:400 30px/1 "Martian Mono", monospace; letter-spacing:0.06em; text-transform:uppercase; color:#5E655F; }
+    .chartcard .fig i { font-style:normal; color:#141A17; }
+    .chartcard svg.mgsvg { margin-top:18px; width:640px; height:480px; overflow:visible; }
+    #badge { position:absolute; left:888px; top:214px; width:96px; height:96px; border-radius:26px; border:4px solid #141A17; overflow:hidden; z-index:20; }
+    #badge img { width:100%; height:100%; object-fit:cover; }
+    #grain { display:none; }
+    /* captions: bottom block from y 1150, never below 1330; ink; keyword gets the mint marker */
+    .grp { position:absolute; left:96px; right:144px; top:1150px; display:flex; flex-direction:column; align-items:flex-start; text-align:left; color:#141A17; }
+    .grp .ar { font:600 62px/1.35 "Readex Pro", sans-serif; direction:rtl; align-self:flex-end; text-align:right; }
+    .grp .lat { font:700 66px/1.12 "Bricolage Grotesque", sans-serif; }
+    .grp .w { display:inline-block; }
+    .grp .kw { background:linear-gradient(transparent 55%, #9FEBD0 55%); padding:0 6px; margin:0 -6px; }
+    .grp.photo { color:#FFFFFF; } .grp.photo .kw { color:#141A17; }
+    /* end card */
+    .endtile { background:#00B5D1; color:#141A17; font:600 96px/1 "Martian Mono", monospace; border:5px solid #141A17; border-radius:28px; box-shadow:16px 16px 0 #141A17; }
+    .endprof { border:4px solid #141A17; border-radius:34px; box-shadow:16px 16px 0 #141A17; }
+    .endtap { background:rgba(0,181,209,.30); box-shadow:0 0 0 12px rgba(0,181,209,.18); }

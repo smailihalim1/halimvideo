@@ -1,0 +1,13 @@
+{
+  "description": "halimvideo guards: never modify a project's source/ originals; warn on low system-drive space before renders",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell",
+        "hooks": [
+          {"type": "command", "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\"", "timeout": 10}
+        ]
+      }
+    ]
+  }
+}

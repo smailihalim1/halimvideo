@@ -1,0 +1,8 @@
+{
+  "id": "lesson-explainer",
+  "client": "tutorat",
+  "name": "Clinical lesson explainer + VO",
+  "summary": "Clinical-years topic explained with diagrams, key points and a voiceover, 45-90 s",
+  "style": "sky-canvas",
+  "status": "planned"
+}

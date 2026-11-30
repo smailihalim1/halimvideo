@@ -1,0 +1,8 @@
+{
+  "id": "exam-fastfire",
+  "client": "tutorat",
+  "name": "Fast-fire exam recap",
+  "summary": "10-20 questions at 1-2 s each, all answers at the end, revision before exams",
+  "style": "quiz-countdown",
+  "status": "planned"
+}

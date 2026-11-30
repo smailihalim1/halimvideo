@@ -1,0 +1,9 @@
+{
+  "id": "medical-story",
+  "client": "dr-frih",
+  "name": "Medical history / story episode",
+  "summary": "Atlas Plates: graph paper, Bodoni captions, cards, VHS ending",
+  "style": "atlas-plates",
+  "status": "ready",
+  "example": "Projects/ultra-processed-reel"
+}

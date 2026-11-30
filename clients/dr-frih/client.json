@@ -1,0 +1,16 @@
+{
+  "id": "dr-frih",
+  "name": "Dr Frih",
+  "kind": "presenter",
+  "status": "waiting-brand",
+  "brand": "dr-frih",
+  "languages": {
+    "voice": [
+      "dz",
+      "fr",
+      "en"
+    ]
+  },
+  "default_style": "atlas-plates",
+  "notes": "Medical content. Brand pack not built yet (handle, photo, colours to collect). Styles can be shared with Halim."
+}

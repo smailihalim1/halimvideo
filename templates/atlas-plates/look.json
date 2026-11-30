@@ -1,0 +1,11 @@
+{
+  "palette": {"ink": "#171717", "accent": "#823082", "accent2": "#6E6F8D", "paper": "#FAFAFA", "paper_bg": "#EDEDED",
+              "white": "#F2F2F2", "serif": "Bodoni Moda", "sans_ar": "Noto Sans Arabic"},
+  "card": {"top": 650, "maxw": 803, "maxh": 640},
+  "caption_modes": {"photo": ["full", "clipfull", "dark"], "alone": ["num"]},
+  "word_enter": {"from": "{opacity:0, filter:\"blur(6px)\"}", "to": "{opacity:1, filter:\"blur(0px)\", duration:0.16, ease:\"power1.out\"}"},
+  "motion": {"enter_s": 0.55, "drift_to": 1.06, "settle_from": 1.16},
+  "grain": true,
+  "clip_light": {},
+  "notes": "Measured from the references: soft 0.5 s arrivals (fade + blur + small rise), slow continuous moves for the whole shot (runs of 1-2.7 s), hard cuts between shots, captions word by word. Captions white on every photo/video with a dark band behind them on light images; ink on the paper."
+}

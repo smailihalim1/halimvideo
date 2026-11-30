@@ -1,0 +1,28 @@
+{
+  "id": "tutorat",
+  "name": "Tutorat Santé Algérie",
+  "kind": "platform",
+  "status": "ready",
+  "site": "https://tutoratsantealgerie.com",
+  "brand": "tutorat",
+  "languages": {
+    "ui": "fr",
+    "hook_voice": "en",
+    "options": [
+      "fr",
+      "en",
+      "dz"
+    ]
+  },
+  "colors": {
+    "primary": "#087F78",
+    "primary_dark": "#065650",
+    "bg": "#F4F4F5",
+    "ink": "#1B1C1F",
+    "correct": "#16A34A",
+    "danger": "#DC2626"
+  },
+  "font": "Inter",
+  "default_style": "quiz-countdown",
+  "source_rules": "Questions come from the platform (user's subscription, built-in browser pane, signed in). Never invent questions or claim an exam/faculty source; prefer undisputed keys; the platform key is sometimes inconsistent (Ostéologie MS Q8 vs Q10)."
+}

@@ -1,0 +1,11 @@
+{
+ "id": "dental-client",
+ "name": "Dental student (name TBD)",
+ "kind": "presenter",
+ "status": "waiting-brand",
+ "brand": "dental-client",
+ "languages": {},
+ "default_style": null,
+ "handle": null,
+ "notes": ""
+}

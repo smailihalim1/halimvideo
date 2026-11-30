@@ -1,0 +1,13 @@
+{
+  "id": "quiz-classic",
+  "client": "tutorat",
+  "name": "Quiz classic (10 questions, 10 s)",
+  "summary": "10 QCM, 10 s countdown with ticks + buzzer, reveal; 2:44",
+  "style": "quiz-countdown",
+  "status": "ready",
+  "length_s": 164,
+  "timer_s": 10,
+  "generator": "templates/quiz-countdown/generator/gen_quiz_classic.py",
+  "example": "Exports/tutorat_quiz_anatomie_1re_annee.mp4",
+  "note": "first version (light cards, ticks); long for a reel"
+}

@@ -1,0 +1,11 @@
+{
+  "palette": {"ink": "#141A17", "accent": "#00B5D1", "accent2": "#00788D", "paper": "#FFFFFF", "paper_bg": "#F2F3EE",
+              "white": "#FFFFFF", "serif": "Bricolage Grotesque", "sans_ar": "Readex Pro"},
+  "card": {"top": 600, "maxw": 840, "maxh": 510},
+  "caption_modes": {"photo": ["full", "clipfull"], "above": ["card", "cut", "split", "clipcard", "face", "mg", "num", "dark"]},
+  "word_enter": {"from": "{opacity:0, y:8, scale:0.92}", "to": "{opacity:1, y:0, scale:1, duration:0.12, ease:\"power3.out\"}"},
+  "motion": {"enter_s": 0.35, "drift_to": 1.04, "settle_from": 1.12},
+  "grain": false,
+  "clip_light": {},
+  "notes": "Tool / tech tutorials. Captions sit in the bottom block (y 1150-1330), 2-4 words, one keyword per chunk with a mint marker (mark it with *word in the script). No blur, no grey preview words, no boxes. The key line stays on the light canvas (no dark beat): avoid the 'dark' shot kind in this style."
+}

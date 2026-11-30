@@ -1,0 +1,8 @@
+{
+  "id": "tech-tutorial",
+  "client": "halim",
+  "name": "Tool / tech tutorial",
+  "summary": "Talking head or voiceover with Signal Board cards, 45-75 s",
+  "style": "signal-board",
+  "status": "ready"
+}

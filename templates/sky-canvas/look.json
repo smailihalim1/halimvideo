@@ -1,0 +1,12 @@
+{
+  "palette": {"ink": "#171517", "accent": "#2491EA", "accent2": "#1178CE", "paper": "#FFFFFF", "paper_bg": "#FFFFFF",
+              "white": "#FFFFFF", "serif": "Inter", "sans_ar": "IBM Plex Sans Arabic"},
+  "card": {"top": 620, "maxw": 840, "maxh": 660},
+  "caption_modes": {"photo": ["full", "clipfull", "dark"], "alone": ["num"]},
+  "word_enter": {"from": "{opacity:0, scale:0.7, filter:\"blur(6px)\", color:\"#8A8B8E\"}", "to": "{opacity:1, scale:1, filter:\"blur(0px)\", color:\"#171517\", duration:0.45, ease:\"power3.out\"}"},
+  "word_enter_kw": {"from": "{opacity:0, scale:0.7, filter:\"blur(6px)\", color:\"#8A8B8E\"}", "to": "{opacity:1, scale:1, filter:\"blur(0px)\", color:\"#2491EA\", duration:0.45, ease:\"power3.out\"}"},
+  "motion": {"enter_s": 0.28, "drift_to": 1.02, "settle_from": 1.1},
+  "grain": false,
+  "clip_light": {},
+  "notes": "One-take motion explainers at 60 fps: no footage, the graphics tell the story and only the key words appear (kinetic headline, 2-8 words) - script lines can be shortened to their key words in work/chunks.json. Dense SFX from templates/sky-canvas/sfx (thump on every card, pop on chips, swoosh on moves). Caption ticks and the camera hook sound are NOT used in this style."
+}

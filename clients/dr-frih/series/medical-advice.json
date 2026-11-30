@@ -1,0 +1,10 @@
+{
+  "id": "medical-advice",
+  "client": "dr-frih",
+  "name": "Medical advice talking head",
+  "summary": "Talking head with lime-bar captions, inserts, corner chips (Pinterest-copied look, see Projects/medical-advice v13)",
+  "style": null,
+  "status": "ready",
+  "example": "Projects/medical-advice",
+  "note": "look not saved as a template yet"
+}

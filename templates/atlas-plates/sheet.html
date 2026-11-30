@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Plates Brand Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Noto+Naskh+Arabic:wght@400..700&family=Noto+Sans+Arabic:wght@400..900&family=Oswald:wght@300..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Spec sheet printed on the style's own grey graph paper. Values in mono so they read as checkable numbers. */
+:root{
+  --canvas:#EDEDED; --corner:#C2C3C3; --grid:#E5E5E5; --ink:#171717; --quote:#0E1A1E; --slate:#6E6F8D; --purple:#823082;
+  --hl:#00B5D1; --ghost:#B9D9D7; --doc:#E6CF1F; --white:#F2F2F2; --dark:#1C1719; --darktext:#FFFDFC;
+  --muted:#5b5b5b; --line:#d2d2d2; --panel:#F7F7F7;
+  --f-serif:"Bodoni Moda", "Didot", Georgia, serif;
+  --f-ar:"Noto Naskh Arabic", "Traditional Arabic", serif;
+  --f-ard:"Noto Sans Arabic", "Segoe UI", sans-serif;
+  --f-cond:"Oswald", "Arial Narrow", sans-serif;
+  --f-mono:"IBM Plex Mono", Consolas, monospace;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:var(--f-serif);font-size:15.5px;line-height:1.55;padding:32px max(16px,env(safe-area-inset-left)) 80px;
+  background-color:var(--canvas);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:23px 23px}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{margin:0}
+h1{font-size:clamp(46px,9vw,92px);line-height:.9;font-weight:700;text-transform:uppercase;letter-spacing:0}
+h1 .gh{opacity:.45;filter:blur(1px)}
+h2{font-size:38px;line-height:1;font-weight:400;font-style:italic}
+h3{font-size:17px;font-weight:700}
+p{margin:0;max-width:72ch}
+.mono,code{font-family:var(--f-mono);font-size:.82em}
+.tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+section{display:flex;flex-direction:column;gap:18px}
+.head{border-top:1.5px solid var(--ink);padding-top:12px;display:flex;flex-direction:column;gap:6px}
+.status{display:inline-block;font-family:var(--f-mono);font-size:12px;background:var(--hl);padding:4px 10px}
+.lede{font-size:19px}
+.note{font-size:13.5px;color:var(--muted)}
+.shadow{box-shadow:-14px 22px 44px rgba(0,0,0,.28)}
+.tbl{overflow-x:auto;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;background:#e6e6e6}
+td.n{font-family:var(--f-mono);font-size:12.5px;white-space:nowrap}
+tr.dim td{color:var(--muted)}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.card{background:var(--panel);padding:18px;min-width:0}
+.cm{display:grid;grid-template-columns:150px 1fr 1fr;background:var(--panel)}
+.cm>div{padding:12px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.cm .h{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:#e6e6e6}
+.cm .dim{font-size:22px;font-style:italic;line-height:1.05}
+.cm .own{border-left:3px solid var(--hl)}
+@media (max-width:760px){.cm{grid-template-columns:1fr}.cm .h{display:none}.cm .dim{border-top:1.5px solid var(--ink);background:#e6e6e6}.cm .ref::before{content:"Matched: ";font-weight:700}.cm .own::before{content:"Yours: ";font-weight:700}}
+.sw{background:var(--panel)}
+.sw .chip{height:78px}
+.sw .meta{padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:14px}
+.sw .meta b{font-family:var(--f-mono);font-weight:600;font-size:13.5px}
+.still{margin:0;display:flex;flex-direction:column;gap:6px}
+.still img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#ccc}
+.still figcaption{font-size:13px;color:var(--muted)}
+/* mock frames: 1080x1920 drawn at 0.25 */
+.mocks{display:flex;gap:22px;flex-wrap:wrap}
+.mock{width:270px;display:flex;flex-direction:column;gap:8px;margin:0}
+.screen{width:270px;height:480px;position:relative;overflow:hidden;outline:1.5px solid var(--ink)}
+.f{position:absolute;left:0;top:0;width:1080px;height:1920px;transform:scale(.25);transform-origin:0 0;overflow:hidden;
+   background-color:var(--canvas);background-image:linear-gradient(var(--grid) 2px,transparent 2px),linear-gradient(90deg,var(--grid) 2px,transparent 2px);background-size:46px 46px}
+.f .vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(140,141,141,.55) 100%)}
+.f .chap{position:absolute;left:96px;top:200px;font:400 30px/1 var(--f-serif);letter-spacing:.06em;color:#6B6B6B}
+.f .badge{position:absolute;right:96px;top:170px;width:96px;height:96px;border-radius:26px;background:#bbb url('../badge-photo.png') center/cover}
+.f .cardp{position:absolute;left:129px;width:803px;top:638px;height:600px;background:center/cover;box-shadow:-14px 22px 44px rgba(0,0,0,.45)}
+.f .cap{position:absolute;left:96px;right:96px;text-align:center;font:italic 400 88px/1 var(--f-serif)}
+.f .capar{position:absolute;left:96px;right:96px;text-align:center;font:500 66px/1.25 var(--f-ar);direction:rtl}
+.f .full{position:absolute;inset:0;background:center/cover}
+.f .ttl{position:absolute;left:96px;right:96px;top:470px;text-align:center;font:700 100px/.95 var(--f-serif);text-transform:uppercase;color:var(--white)}
+.f .ttl .gh{opacity:.45;filter:blur(2px);display:block}
+.f .date{position:absolute;right:60px;top:430px;font:400 370px/1 var(--f-cond);color:var(--slate);opacity:.85}
+.f .hlq{background:var(--hl);padding:2px 4px}
+.f .dark{position:absolute;inset:0;background:var(--dark)}
+.f .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 3px,transparent 3px 6px)}
+.f .follow{position:absolute;left:240px;right:240px;top:640px;height:150px;background:var(--hl);border-radius:28px;font:600 64px/150px var(--f-ard);text-align:center;color:var(--ink)}
+.f .profile{position:absolute;left:150px;right:150px;top:880px;background:#fff;border-radius:34px;overflow:hidden}
+.f .safe{position:absolute;left:96px;top:168px;width:840px;height:1162px;outline:4px dashed rgba(0,120,141,.8);display:none}
+.showsafe .f .safe{display:block}
+.mock figcaption{font-size:12.5px;color:var(--muted)}
+.toggle{font-family:var(--f-mono);font-size:12px;border:1.5px solid var(--ink);background:var(--panel);padding:6px 12px;cursor:pointer;align-self:flex-start}
+.spec{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-bottom:1px solid var(--line)}
+.spec .s{line-height:1.1;overflow-wrap:anywhere}
+ul{margin:0;padding-left:18px}
+li{margin:4px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:600px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header style="display:flex;flex-direction:column;gap:16px">
+  <span class="tag">Brand/atlas-plates · v2.0 · approved 2026-11-16 · close match</span>
+  <h1>Atlas <span class="gh">Plates</span></h1>
+  <div><span class="status">APPROVED v2.0 · STORY EPISODES · SIGNAL BOARD STAYS FOR TUTORIALS</span></div>
+  <p class="lede">A close match of the medical-history series in your <code>references 1</code> folder (links 3–8). The paper, type, colours, cards, motion, pace and sound copy the values I measured from their frames and audio. What stays yours: no logo, name, avatar or wording of theirs, your brand blue as the highlight, and your own end card.</p>
+  <p class="note">Exact values: <code>Brand/atlas-plates/brand-tokens.json</code>. Measurements: <code>references 1/analysis/</code>. The previous original look (v1.0) is kept in <code>Brand/atlas-plates/archive/</code> if you ever want it back.</p>
+</header>
+
+<!-- 01 -->
+<section>
+  <div class="head"><span class="tag">01</span><h2>What I measured</h2></div>
+  <p>Links 1 and 2 were the same pin, so there are 7 videos. Links 3–8 are one creator's series and are what v2.0 copies. Link 1 is another creator (a template promo) and is not used.</p>
+  <div class="tbl shadow"><table>
+    <thead><tr><th>Reel</th><th>Length</th><th>Format</th><th>Full-frame cuts /min</th><th>Median time between on-screen changes</th><th>Longest still</th><th>Hard cuts</th><th>Zoom moves</th><th>Brightness / saturation</th><th>LUFS · LRA · peak</th></tr></thead>
+    <tbody>
+      <tr><td>link 3</td><td class="n">31.0 s</td><td class="n">1080×1920 · 30</td><td class="n">7.7</td><td class="n">0.33 s</td><td class="n">6.76 s</td><td class="n">100%</td><td class="n">2 in</td><td class="n">168 / 35</td><td class="n">−14.1 · 1.1 · −2.1</td></tr>
+      <tr><td>link 4</td><td class="n">34.2 s</td><td class="n">1080×1920 · 29.97</td><td class="n">14.0</td><td class="n">0.80 s</td><td class="n">3.43 s</td><td class="n">100%</td><td class="n">3 settle-out</td><td class="n">171 / 38</td><td class="n">−14.1 · 1.0 · −2.1</td></tr>
+      <tr><td>link 5</td><td class="n">45.4 s</td><td class="n">1080×1920 · 25</td><td class="n">6.6</td><td class="n">0.32 s</td><td class="n">2.76 s</td><td class="n">100%</td><td class="n">4 out · 1 in</td><td class="n">182 / 16</td><td class="n">−14.1 · 1.3 · −0.9</td></tr>
+      <tr><td>link 6</td><td class="n">39.7 s</td><td class="n">1080×1920 · 29.97</td><td class="n">15.1</td><td class="n">0.60 s</td><td class="n">4.77 s</td><td class="n">100%</td><td class="n">1 out</td><td class="n">168 / 38</td><td class="n">−14.1 · 1.8 · −2.6</td></tr>
+      <tr><td>link 7</td><td class="n">42.9 s</td><td class="n">1080×1920 · 29.97</td><td class="n">8.4</td><td class="n">0.70 s</td><td class="n">3.77 s</td><td class="n">100%</td><td class="n">4 out</td><td class="n">176 / 24</td><td class="n">−14.2 · 2.8 · −0.7</td></tr>
+      <tr><td>link 8</td><td class="n">48.3 s</td><td class="n">1080×1920 · 30</td><td class="n">14.9</td><td class="n">0.33 s</td><td class="n">3.60 s</td><td class="n">83%</td><td class="n">6 out · 2 in</td><td class="n">182 / 25</td><td class="n">−14.2 · 2.4 · −0.6</td></tr>
+      <tr><td><b>Series</b></td><td class="n"><b>41.3 s</b></td><td class="n">1080×1920</td><td class="n"><b>11.2</b></td><td class="n"><b>0.47 s</b></td><td class="n">2.8–6.8 s</td><td class="n"><b>100%</b></td><td class="n">18 of 23 settle-out</td><td class="n">168–182 / 16–38</td><td class="n"><b>−14.1</b> · 1.0–2.8</td></tr>
+      <tr class="dim"><td>link 1 (not used)</td><td class="n">26.2 s</td><td class="n">720×1280 · 30</td><td class="n">29.8</td><td class="n">0.33 s</td><td class="n">2.04 s</td><td class="n">69%</td><td class="n">10</td><td class="n">109 / 30</td><td class="n">−14.3 · 2.8 · −0.1</td></tr>
+    </tbody>
+  </table></div>
+  <div class="tbl shadow"><table>
+    <thead><tr><th>Reel</th><th>Voice starts / ends</th><th>Talking share</th><th>Syllables /s</th><th>Longest pause</th><th>Music under voice</th><th>Music present</th><th>Clear SFX /min</th></tr></thead>
+    <tbody>
+      <tr><td>link 3</td><td class="n">0.0 / 29.3 s</td><td class="n">92%</td><td class="n">5.52 (≈175 wpm)</td><td class="n">0.19 s</td><td class="n">−29.0 dB</td><td class="n">73%</td><td class="n">5.8</td></tr>
+      <tr><td>link 4</td><td class="n">0.0 / 32.3 s</td><td class="n">89%</td><td class="n">5.76 (≈186 wpm)</td><td class="n">0.26 s</td><td class="n">−32.0 dB</td><td class="n">61%</td><td class="n">10.5</td></tr>
+      <tr><td>link 5</td><td class="n">0.0 / 42.7 s</td><td class="n">89%</td><td class="n">6.06</td><td class="n">0.27 s</td><td class="n">−13.9 dB</td><td class="n">93%</td><td class="n">1.3</td></tr>
+      <tr><td>link 6</td><td class="n">0.0 / 37.8 s</td><td class="n">92%</td><td class="n">5.40</td><td class="n">0.33 s</td><td class="n">−31.5 dB</td><td class="n">68%</td><td class="n">9.1</td></tr>
+      <tr><td>link 7</td><td class="n">0.0 / 41.0 s</td><td class="n">88%</td><td class="n">5.43</td><td class="n">0.27 s</td><td class="n">−32.8 dB</td><td class="n">60%</td><td class="n">9.8</td></tr>
+      <tr><td>link 8</td><td class="n">0.0 / 46.4 s</td><td class="n">84%</td><td class="n">5.50</td><td class="n">0.47 s</td><td class="n">−24.5 dB</td><td class="n">91%</td><td class="n">8.7</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Visuals: colour-histogram cut detection, a blur-proof change detector, feature-matched zoom tracking, pixel sampling of colours and shadows, frame-by-frame strips for animation. Audio: ffmpeg <code>ebur128</code>, Demucs voice/music split, Whisper <code>small</code> (link 5's Darija/French mix came out garbled, so it has syllables only). Fonts are identified by eye; the sheet names the closest free match. SFX counts are approximate.</p>
+</section>
+
+<!-- 02 -->
+<section>
+  <div class="head"><span class="tag">02</span><h2>The references, at a glance</h2></div>
+  <div class="grid g4">
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-card.jpg" alt=""><figcaption>Card on graph paper, caption above.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-behind.jpg" alt=""><figcaption>Title behind a cut-out subject.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-number.jpg" alt=""><figcaption>Year in condensed slate type.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-cutout.jpg" alt=""><figcaption>Cut-out with cyan ghost, name + role.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-quote.jpg" alt=""><figcaption>Quote with a box highlight.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-caption.jpg" alt=""><figcaption>Italic caption alone, mid-screen.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-chart.jpg" alt=""><figcaption>"FIG." chart on a rounded card.</figcaption></figure>
+    <figure class="still"><img class="shadow" src="../../references%201/analysis/frames/r-dark.jpg" alt=""><figcaption>Dark VHS ending clip.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 03 -->
+<section>
+  <div class="head"><span class="tag">03</span><h2>Matched, and what stays yours</h2></div>
+  <div class="cm shadow">
+    <div class="h">Area</div><div class="h">Matched to the references</div><div class="h">Stays yours</div>
+
+    <div class="dim">Background</div>
+    <div class="ref">Grey paper <code>#EDEDED</code>, vignette to <code>#C2C3C3</code> at the corners, 46 px graph grid in <code>#E5E5E5</code>, paper weave and moving film grain.</div>
+    <div class="own">—</div>
+
+    <div class="dim">Images</div>
+    <div class="ref">Archival photos, paintings, documents in their own colours. Cards 803 px wide (x 129–932) from y 638, shadow −14 / +22 px, 44 px blur, 45% black. Square photos, 12 px white mat on portraits, 36 px radius on paintings.</div>
+    <div class="own">Your own sources for every episode.</div>
+
+    <div class="dim">Fonts</div>
+    <div class="ref">Bodoni Moda (high-contrast serif: italic captions, caps titles), Noto Naskh Arabic (captions), Noto Sans Arabic 800 with stretched letters (Arabic titles), Oswald (years).</div>
+    <div class="own">—</div>
+
+    <div class="dim">Colours</div>
+    <div class="ref">Ink <code>#171717</code>, slate violet <code>#6E6F8D</code> titles, purple <code>#823082</code> chapter numbers, cyan ghost <code>#B9D9D7</code>, dark ending <code>#1C1719</code>.</div>
+    <div class="own">Highlight box in your brand blue <code>#00B5D1</code> instead of their teal <code>#94CDCB</code>.</div>
+
+    <div class="dim">Captions</div>
+    <div class="ref">1–3 words, centred mid-screen (≈y 575 above a card, y 770–930 alone, y 760–880 on photos). Italic Bodoni 88 px / Naskh 66 px. Words cut in at full opacity on their spoken start. Arabic then Latin when both.</div>
+    <div class="own">Your keyboard tick on each word (v1.2). Words stay inside your safe area.</div>
+
+    <div class="dim">Motion graphics</div>
+    <div class="ref">Titles behind the subject with ghosted second words (45% opacity, 2 px blur), years in Oswald 370 px slate, big numbers, chapter numerals in purple, cut-outs with cyan ghost (+10, +6 px) and name + italic role, quote with highlight box, "FIG." chart card, yellow highlighter on documents.</div>
+    <div class="own">Chapter label <code>CASE NN — PLACE YEAR</code> (your choice) set in their serif.</div>
+
+    <div class="dim">Animation</div>
+    <div class="ref">Cards pop in over 3 frames with motion blur, or grow 0.74→1.0 over 0.4 s. Card hard-cuts to the same image full-frame, defocused 12 px → sharp in 0.45 s, settling from 1.05–1.46× to 1.0. Highlighter wipes in 0.3 s.</div>
+    <div class="own">—</div>
+
+    <div class="dim">Cuts and pace</div>
+    <div class="ref">Hard cuts only; 7–15 full-frame cuts a minute; median change every 0.47 s; still up to 3.5 s; 31–48 s long; voice from 0.0 s at 5.4–6.1 syllables a second, pauses under 0.45 s.</div>
+    <div class="own">—</div>
+
+    <div class="dim">Ending</div>
+    <div class="ref">Dark full-frame film/meme clip at 85–95%: scanlines every 6 px, red/cyan split ±10 px, white Naskh + italic Bodoni captions.</div>
+    <div class="own">Your end card (Follow tile + profile, 3.5 s) instead of their logo sting.</div>
+
+    <div class="dim">Music</div>
+    <div class="ref">Soft melodic bed (piano/strings, no drums, no beat) about 28 dB under the voice, out for 27–40% of the runtime.</div>
+    <div class="own">Asked per video, as before.</div>
+
+    <div class="dim">Sound effects</div>
+    <div class="ref">6–11 a minute: low booms on reveals and big numbers, short risers into cuts.</div>
+    <div class="own">Your camera-charge hook sound and caption ticks.</div>
+
+    <div class="dim">Voice</div>
+    <div class="ref">Wall-to-wall narration, −14 LUFS, LRA 1–2.8.</div>
+    <div class="own">Your dry voice chain (<code>voice_fx.py</code>) and true peak ≤ −1 dBTP.</div>
+
+    <div class="dim">Never copied</div>
+    <div class="ref">—</div>
+    <div class="own">Their logo tile or sting, name, handle, avatar, watermark, scripts and on-screen wording, and their graphics files.</div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section>
+  <div class="head"><span class="tag">04</span><h2>Colour</h2></div>
+  <div class="grid g4">
+    <div class="sw shadow"><div class="chip" style="background:radial-gradient(ellipse,#EDEDED 45%,#C2C3C3 100%)"></div><div class="meta"><b>#EDEDED → #C2C3C3</b><span>Paper, centre to corner</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:#E5E5E5"></div><div class="meta"><b>#E5E5E5</b><span>Grid lines, 46 px</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--ink)"></div><div class="meta"><b>#171717</b><span>Ink</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--quote)"></div><div class="meta"><b>#0E1A1E</b><span>Quote ink</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--slate)"></div><div class="meta"><b>#6E6F8D</b><span>Slate · titles &amp; years on photos (85%)</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--purple)"></div><div class="meta"><b>#823082</b><span>Purple · chapter numerals</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--hl)"></div><div class="meta"><b>#00B5D1</b><span>Your blue · quote highlight, Follow tile</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--ghost)"></div><div class="meta"><b>#B9D9D7</b><span>Cut-out ghost</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--doc)"></div><div class="meta"><b>#E6CF1F</b><span>Document highlighter (multiply 85%)</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--white)"></div><div class="meta"><b>#F2F2F2</b><span>Text on photos</span></div></div>
+    <div class="sw shadow"><div class="chip" style="background:var(--dark)"></div><div class="meta"><b>#1C1719 / #FFFDFC</b><span>Dark ending bg / text</span></div></div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section>
+  <div class="head"><span class="tag">05</span><h2>Type</h2></div>
+  <p class="note">Sizes are pixels on the 1080×1920 frame; samples are drawn at about a third.</p>
+  <div class="card shadow">
+    <div class="spec"><span class="tag">Caption · Bodoni Moda italic 400 · 88 px · line 1.0 · lowercase as spoken</span><span class="s" style="font:italic 400 30px/1 var(--f-serif)">no more fever</span></div>
+    <div class="spec"><span class="tag">Arabic caption · Noto Naskh Arabic 500 · 66 px · line 1.25 · stretch allowed</span><span class="s" dir="rtl" style="font:500 24px/1.25 var(--f-ar)">منين جـــات الكوليرا؟</span></div>
+    <div class="spec"><span class="tag">Title · Bodoni Moda 700 · 100 px · caps · ghost line 45% + 2 px blur</span><span class="s" style="font:700 36px/.95 var(--f-serif);text-transform:uppercase">The pump<br><span style="opacity:.45;filter:blur(.7px)">handle</span></span></div>
+    <div class="spec"><span class="tag">Arabic title · Noto Sans Arabic 800 · 130 px · stretched joins</span><span class="s" dir="rtl" style="font:800 44px/1.1 var(--f-ard)">البومبـــا</span></div>
+    <div class="spec"><span class="tag">Year · Oswald 400 · 370 px · slate 85%</span><span class="s" style="font:400 120px/1 var(--f-cond);color:var(--slate);opacity:.85">1854</span></div>
+    <div class="spec"><span class="tag">Big number · Bodoni Moda 700 · 200 px · Chapter numeral · Bodoni Moda 400 · 150 px · purple</span><span><span class="s" style="font:700 64px/1 var(--f-serif);color:var(--slate)">616</span> &nbsp; <span class="s" style="font:400 52px/1 var(--f-serif);color:var(--purple)">2</span></span></div>
+    <div class="spec"><span class="tag">Name 52 px + role italic 48 px · Quote 40 px with highlight box</span><span style="font:400 20px/1.2 var(--f-serif)">John Snow<br><i>physician</i></span><span style="font:400 16px/1.3 var(--f-serif);color:var(--quote)">"take the <span style="background:var(--hl);padding:1px 3px">handle</span> off"</span></div>
+    <div class="spec" style="border:0"><span class="tag">Chapter label (yours) · Bodoni Moda 400 · 30 px · caps · tracking 0.06</span><span style="font:400 13px/1 var(--f-serif);letter-spacing:.06em;color:#6B6B6B">CASE 02 — LONDON 1854</span></div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section id="frames">
+  <div class="head"><span class="tag">06</span><h2>Four frames, to scale</h2></div>
+  <button class="toggle" type="button" onclick="document.getElementById('frames').classList.toggle('showsafe')">Show / hide safe area (y 168–1330, x 96–936)</button>
+  <div class="mocks">
+    <figure class="mock"><div class="screen"><div class="f">
+      <div class="vig"></div><div class="chap">CASE 02 — LONDON 1854</div><div class="badge"></div>
+      <div class="cap" style="top:520px">the first case</div>
+      <div class="cardp" style="background-image:url('img/grade-before.jpg')"></div>
+      <div class="safe"></div></div></div>
+      <figcaption>Card on paper: caption baseline 30 px above the card (y≈575), card x 129–932 from y 638, shadow down-left.</figcaption></figure>
+
+    <figure class="mock"><div class="screen"><div class="f">
+      <div class="full" style="background-image:url('img/grade-before.jpg');transform:scale(1.05)"></div>
+      <div class="date">1854</div>
+      <div class="capar" style="top:770px;color:var(--white)">منين جات الكوليرا؟</div>
+      <div class="safe"></div></div></div>
+      <figcaption>Same image full-frame after a hard cut, settling 1.05→1.0; year in Oswald slate, partly behind the subject.</figcaption></figure>
+
+    <figure class="mock"><div class="screen"><div class="f">
+      <div class="full" style="background-image:url('img/grade-before.jpg')"></div>
+      <div class="ttl">The pump<span class="gh">handle</span></div>
+      <div class="cap" style="top:820px;color:var(--white)">nobody <span class="hlq" style="color:var(--ink)">listened</span></div>
+      <div class="safe"></div></div></div>
+      <figcaption>Title behind the subject with a ghosted second word; one highlighted word in your blue.</figcaption></figure>
+
+    <figure class="mock"><div class="screen"><div class="f">
+      <div class="full" style="background-image:url('img/grade-before.jpg');filter:blur(2px) saturate(.6) brightness(.45);box-shadow:inset 0 0 0 2000px rgba(28,23,25,.35)"></div>
+      <div class="full" style="background-image:url('img/grade-before.jpg');mix-blend-mode:screen;opacity:.25;transform:translateX(10px);filter:brightness(.45) sepia(1) saturate(6) hue-rotate(-50deg)"></div>
+      <div class="scan"></div>
+      <div class="capar" style="top:740px;color:var(--darktext)">وبقـــاو يضحكو</div>
+      <div class="cap" style="top:840px;color:var(--darktext)">c'était normal</div>
+      <div class="safe"></div></div></div>
+      <figcaption>Dark ending: scanlines every 6 px, red/cyan split ±10 px, white captions. Then your 3.5 s end card.</figcaption></figure>
+  </div>
+  <p class="note">Mock-ups use a frame of your own footage as a stand-in image.</p>
+</section>
+
+<!-- 07 -->
+<section>
+  <div class="head"><span class="tag">07</span><h2>Motion and timing</h2></div>
+  <div class="tbl shadow"><table>
+    <thead><tr><th>Move</th><th>Duration</th><th>Values</th><th>Ease</th></tr></thead>
+    <tbody>
+      <tr><td>Card pop</td><td class="n">3 frames (100 ms)</td><td class="n">scale 1.12 → 1 · motion blur</td><td class="n">—</td></tr>
+      <tr><td>Card grow</td><td class="n">12 frames (400 ms)</td><td class="n">scale 0.74 → 1.0</td><td class="n">(0.16, 1, 0.3, 1)</td></tr>
+      <tr><td>Card → full-frame</td><td class="n">cut + 450 ms</td><td class="n">same image fills frame · blur 12 → 0 px</td><td class="n">(0.16, 1, 0.3, 1)</td></tr>
+      <tr><td>Settle zoom</td><td class="n">300–1000 ms</td><td class="n">scale 1.05–1.46 → 1.0 (18 of 23 moves)</td><td class="n">(0.22, 1, 0.36, 1)</td></tr>
+      <tr><td>Push-in (rare)</td><td class="n">whole shot</td><td class="n">1.00 → 1.06 (5 of 23 moves)</td><td class="n">linear</td></tr>
+      <tr><td>Caption word</td><td class="n">0 ms</td><td class="n">cuts in at full opacity on its start time</td><td class="n">—</td></tr>
+      <tr><td>Cut-out</td><td class="n">3 frames</td><td class="n">motion blur · cyan ghost +10/+6 px, 1 frame behind</td><td class="n">—</td></tr>
+      <tr><td>Highlight box</td><td class="n">150 ms</td><td class="n">wipes in the reading direction</td><td class="n">(0.16, 1, 0.3, 1)</td></tr>
+      <tr><td>Document highlighter</td><td class="n">300 ms</td><td class="n">wipes along one line</td><td class="n">linear</td></tr>
+      <tr><td>Transitions</td><td class="n">0</td><td>hard cuts only</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 08 -->
+<section>
+  <div class="head"><span class="tag">08</span><h2>Pace and sound targets</h2></div>
+  <div class="tbl shadow"><table>
+    <thead><tr><th>Check</th><th>Target (= references)</th><th>How to check a render</th></tr></thead>
+    <tbody>
+      <tr><td>Length</td><td class="n">31–48 s (aim 41 s) + your 3.5 s end card</td><td class="n">ffprobe duration</td></tr>
+      <tr><td>Voice</td><td class="n">from 0.0 s · 5.4–6.1 syll/s (≈175–186 wpm) · pauses ≤ 0.45 s · talking 84–92%</td><td class="n">caption list timings</td></tr>
+      <tr><td>On-screen change</td><td class="n">median 0.47 s · nothing still over 3.5 s</td><td class="n">change detector</td></tr>
+      <tr><td>Full-frame cuts</td><td class="n">7–15 /min</td><td class="n">cut detector</td></tr>
+      <tr><td>Loudness</td><td class="n">−14 LUFS · LRA 1.0–2.8 · TP ≤ −1.0 dBTP</td><td class="n">ffmpeg ebur128=peak=true</td></tr>
+      <tr><td>Music</td><td class="n">≈ −28 dB under voice (−33 to −24) · out 27–40% · ask first</td><td class="n">Demucs split</td></tr>
+      <tr><td>SFX</td><td class="n">6–11 /min (booms, risers) + your ticks and hook</td><td class="n">edit timeline</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 09 -->
+<section>
+  <div class="head"><span class="tag">09</span><h2>Your decisions</h2></div>
+  <ul>
+    <li><b>Scope (v0.2):</b> second series style for story / medical-history episodes; Signal Board stays for tutorials.</li>
+    <li><b>Chapter label (v0.3):</b> <code>CASE NN — PLACE YEAR</code>, kept in v2.0 in the references' serif.</li>
+    <li><b>Close match (v2.0):</b> copy the references' look and technique in every measured detail, keep your blue highlight and end card, never their branding or wording.</li>
+    <li><b>Replaced by v2.0:</b> the duotone grade with one colour image (v0.4) — photos now keep their colours; the tilted joke clip (v0.5) — the ending is now the references' dark full-frame clip, which overrides your v1.2 "no dark beat" rule for this style only.</li>
+  </ul>
+</section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "id": "exam-mock",
+  "client": "tutorat",
+  "name": "Mock exam (examen blanc)",
+  "summary": "Question n/N with one global countdown, fast flips, final score + correction screen",
+  "style": "quiz-countdown",
+  "status": "planned"
+}

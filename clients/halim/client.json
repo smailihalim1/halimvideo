@@ -1,0 +1,15 @@
+{
+  "id": "halim",
+  "name": "Halim Smaili",
+  "kind": "presenter",
+  "status": "ready",
+  "handle": "@halimsmaili1",
+  "brand": "halim",
+  "languages": {
+    "voice": "dz",
+    "terms": "en",
+    "captions": "dz-arabic + en spans"
+  },
+  "default_style": "signal-board",
+  "notes": "Darija spelling «هاكا» (not «هاكو»). Voice chain: de-reverb + Demucs + polish, AAC 320. Caption key ticks + camera-charge hook sound (Signal Board)."
+}

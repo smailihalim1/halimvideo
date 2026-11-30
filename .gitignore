@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+node_modules/
+*.bak/
+*.bak
+# brand packs with logos, photos and voices stay local (~/.halimvideo/brands)
+brands/*
+!brands/example/
+# renders and work files never go in the repo
+*.mp4
+*.mov
+*.webm
+renders/
+temp/

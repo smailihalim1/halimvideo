@@ -1,0 +1,47 @@
+    @font-face { font-family: "Bodoni Moda"; src: url("assets/fonts/BodoniModa.ttf"); font-weight: 400 900; font-style: normal; }
+    @font-face { font-family: "Bodoni Moda"; src: url("assets/fonts/BodoniModa-Italic.ttf"); font-weight: 400 900; font-style: italic; }
+    @font-face { font-family: "Noto Sans Arabic"; src: url("assets/fonts/NotoSansArabic.ttf"); font-weight: 100 900; }
+    #root { position:absolute; inset:0; overflow:hidden; background:#EDEDED; }
+    /* grey graph paper: 46 px grid, vignette to the corners */
+    #paper { position:absolute; inset:0;
+      background-image: radial-gradient(ellipse 75% 70% at 50% 50%, rgba(194,195,195,0) 55%, #C2C3C3 100%),
+        linear-gradient(#E5E5E5 1px, transparent 1px), linear-gradient(90deg, #E5E5E5 1px, transparent 1px);
+      background-size: 100% 100%, 46px 46px, 46px 46px; background-position: 0 0, -7px -12px, -7px -12px; }
+    /* cards: shadow down-left (light from top-right) */
+    .card { position:absolute; box-shadow:-14px 22px 44px rgba(0,0,0,0.45); }
+    .card.photo { border-radius:0; } .card.portrait { padding:12px; background:#F7F7F7; } .card.illustration { border-radius:36px; }
+    .cardin { overflow:hidden; border-radius:inherit; } .cardin img { width:100%; display:block; }
+    .cutw { position:absolute; } .cutw img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; }
+    .fullimg { position:absolute; inset:0; width:1080px; height:1920px; object-fit:cover; }
+    .fullw { position:absolute; inset:0; z-index:2; }
+    .fullvid { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .scrim { position:absolute; inset:0; pointer-events:none;
+      background:linear-gradient(180deg, rgba(0,0,0,0) 22%, rgba(0,0,0,0.42) 38%, rgba(0,0,0,0.42) 58%, rgba(0,0,0,0) 74%); }
+    .darkbg { position:absolute; inset:0; background:#1C1719; z-index:1; }
+    .vidw { position:absolute; } .vidcard { width:100%; display:block; box-shadow:-14px 22px 44px rgba(0,0,0,0.45); }
+    .title { position:absolute; left:96px; right:96px; top:430px; text-align:center; font:700 100px/0.95 "Bodoni Moda", serif;
+      color:#6E6F8D; opacity:0.85; text-transform:uppercase; display:flex; flex-direction:column; align-items:center; }
+    .title .ghost { opacity:0; filter:blur(2px); }
+    .title.onDark { color:#F2F2F2; opacity:0.92; }
+    .chapnum { position:absolute; left:0; right:0; top:560px; text-align:center; font:400 150px/1 "Bodoni Moda", serif; color:#823082; }
+    .chartcard { position:absolute; left:190px; top:640px; width:700px; height:650px; background:#FAFAFA; border-radius:36px;
+      box-shadow:-14px 22px 44px rgba(0,0,0,0.45); display:flex; flex-direction:column; align-items:center; padding-top:34px; }
+    .chartcard .fig { font:700 40px/1 "Bodoni Moda", serif; color:#171717; } .chartcard .fig i { font-weight:400; font-size:28px; }
+    .chartcard svg.mgsvg { margin-top:22px; width:640px; height:480px; overflow:visible; }
+    #badge { position:absolute; left:836px; top:168px; width:100px; height:100px; border-radius:50%; overflow:hidden;
+      box-shadow:-14px 22px 44px rgba(0,0,0,0.45); z-index:20; } #badge img { width:100%; height:100%; object-fit:cover; }
+    #grain { position:absolute; inset:-64px; background:url("assets/img/grain.png"); opacity:0.10; mix-blend-mode:overlay; z-index:30; pointer-events:none; }
+    /* captions: Arabic line first (clean Arabic sans), Latin line in Didone italic; mid-screen, never in the lower band */
+    .grp { position:absolute; left:96px; right:96px; display:flex; flex-direction:column; align-items:center; text-align:center; color:#171717; }
+    .grp .ar { font:400 70px/1.3 "Noto Sans Arabic", sans-serif; direction:rtl; }
+    .grp .lat { font:italic 400 84px/1.0 "Bodoni Moda", serif; letter-spacing:-0.01em; }
+    .grp .w { display:inline-block; }
+    .grp .kw { background:linear-gradient(transparent 8%, #00B5D1 8%, #00B5D1 92%, transparent 92%); padding:0 4px; color:#0E1A1E; }
+    .grp.above { bottom:1310px; }
+    .grp.alone { top:770px; }
+    .grp.photo { top:760px; color:#F2F2F2; }
+    .grp.photo .kw { color:#0E1A1E; }
+    /* end card */
+    .endtile { background:#00B5D1; color:#171717; font:italic 400 88px/1 "Bodoni Moda", serif; box-shadow:-14px 22px 44px rgba(0,0,0,0.45); }
+    .endprof { box-shadow:-14px 22px 44px rgba(0,0,0,0.45); }
+    .endtap { background:rgba(0,181,209,.30); box-shadow:0 0 0 12px rgba(0,181,209,.18); }

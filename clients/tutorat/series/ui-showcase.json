@@ -1,0 +1,12 @@
+{
+  "id": "ui-showcase",
+  "client": "tutorat",
+  "name": "Platform UI showcase",
+  "summary": "Features on a real phone/laptop mockup (QCM, cours PDF, examens blancs, classement, chat) with a CTA",
+  "style": "quiz-countdown",
+  "status": "planned",
+  "uses": [
+    "reanimate (copy a UI motion)",
+    "registry: device-frame-stage, screen-flow-carousel"
+  ]
+}
