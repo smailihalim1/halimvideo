@@ -1,0 +1,6 @@
+paper.wav  - paper slide, Kingofgamers_cz (Freesound), CC0
+page.wav   - page turn, davidbain (Freesound), CC0
+whoosh.wav - air swoosh, qubodup (Freesound), CC0
+glitch.wav - "Glitch 1", nkzelula (Freesound), CC BY - credit in the post
+tape.wav   - keyfall + tape stop (last 1.2 s), trader_one (Freesound), CC0
+All trimmed and peak-normalised by generator/prep_atlas_sfx.py.

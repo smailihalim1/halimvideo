@@ -1,0 +1,39 @@
+{
+  "palette": {
+    "ink": "#171717",
+    "accent": "#087F78",
+    "accent2": "#5EEAD4",
+    "paper": "#FAFAFA",
+    "paper_bg": "#EDEDED",
+    "white": "#F2F2F2",
+    "serif": "Bodoni Moda",
+    "sans_ar": "Noto Sans Arabic"
+  },
+  "card": {
+    "top": 650,
+    "maxw": 803,
+    "maxh": 640
+  },
+  "caption_modes": {
+    "above": ["word-by-word"],
+    "alone": ["word-by-word"],
+    "photo": ["word-by-word"],
+    "photolow": ["word-by-word"]
+  },
+  "word_enter": {
+    "from": "{opacity:0, filter:\"blur(6px)\"}",
+    "to": "{opacity:1, filter:\"blur(0px)\", duration:0.16, ease:\"power1.out\"}"
+  },
+  "word_enter_kw": {
+    "from": "{opacity:0, filter:\"blur(6px)\"}",
+    "to": "{opacity:1, filter:\"blur(0px)\", duration:0.16, ease:\"power1.out\"}"
+  },
+  "motion": {
+    "enter_s": 0.55,
+    "drift_to": 1.06,
+    "settle_from": 1.16
+  },
+  "grain": true,
+  "clip_light": {},
+  "notes": "Built by generator/gen_atlas.py (shot list SH + SRT; card/full/clip/fig/paper/num/vhs/end). Copy it into the project's work/, set APP, SRT, KW and SH, then render."
+}

@@ -12,6 +12,7 @@ teal #087F78, Inter, light grey #F4F4F5, white cards, green #16A34A for correct,
 - Public comments on the platform are posted only after the user approves the drafts.
 
 - Lessons (3D clay, tutorat-3d-lesson): captions from the user's SRT; French and Darija never share the screen; 3-4 words, word-by-word slide up + blur; show look options before a new 3D look; plan approved before building.
+- Lessons (Atlas, tutorat-atlas-lesson): same voice and SRT rules; archive plates (Wellcome, credited) + Pexels; shot plan table approved before building; a voice taken from an already-mixed video goes through Demucs first. When a new lesson comes in, ask which lesson look (3D clay or Atlas).
 
 ## Series
 See series/*.json (`python -m halimvideo clients --series`).

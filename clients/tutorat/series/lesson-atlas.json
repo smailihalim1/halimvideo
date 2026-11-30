@@ -1,0 +1,11 @@
+{
+  "id": "lesson-atlas",
+  "client": "tutorat",
+  "name": "Clinical / first-aid lesson (Atlas: archive plates)",
+  "summary": "User's Darija voice, archive plates and paintings on grey graph paper, big words on full frames, FIG. cards, one VHS beat, Darija + Bodoni italic captions word by word, teal end tile",
+  "style": "tutorat-atlas-lesson",
+  "status": "ready",
+  "generator": "templates/tutorat-atlas-lesson/generator/gen_atlas.py",
+  "example": "Exports/tutorat_rcp_atlas.mp4",
+  "length_s": 56
+}
