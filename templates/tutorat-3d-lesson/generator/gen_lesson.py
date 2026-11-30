@@ -9,10 +9,10 @@ from pathlib import Path
 import os, sys
 
 APP = Path(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("LESSON_APP", "."))  # HyperFrames project dir
-CUT_FROM, CUT_TO = 52.98, 64.95
-SHIFT = CUT_TO - CUT_FROM
-VOICE_LEN = 60.307
-TOTAL = 61.3
+CUT_FROM, CUT_TO, BREATH = 53.07, 64.92, 0.15
+SHIFT = CUT_TO - CUT_FROM - BREATH
+VOICE_LEN = 60.58
+TOTAL = 61.55
 W, H = 1080, 1920
 
 
@@ -43,7 +43,7 @@ SRT = [  # (start, end, text) from the user's script (original audio times); lin
     (44.74, 46.86, "وأنت ابدا دركا 30 compressions،"),
     (47.17, 49.80, "la réanimation cardio-pulmonaire"),
     (49.80, 51.20, "avec 2 insufflations،"),
-    (51.20, 52.98, "وما تحبسش حتى يوصل"),
+    (51.20, 53.07, "وما تحبسش حتى يوصل"),
     (64.98, 67.17, "Le défibrillateur semi-automatique."),
     (67.72, 70.89, "هاد الثواني يقدو يسلكو حياة تاع واحد."),
 ]
@@ -124,7 +124,7 @@ PRESS0, PRESS_DT, PRESS_N = 44.95, 0.545, 11
 
 # 3D objects: id -> (in, out)
 OBJ = {"person": (0.15, 14.55), "mega": (14.80, 20.10), "lungs": (27.25, 29.35), "heart": (29.50, 36.50),
-       "dsa": (36.70, 44.60), "phone": (39.85, 44.60), "chest": (44.80, 51.05), "dsa2": (53.00, 55.60), "heart2": (55.80, TOTAL)}
+       "dsa": (36.70, 44.60), "phone": (39.85, 44.60), "chest": (44.80, 51.05), "dsa2": (53.28, 55.85), "heart2": (56.05, TOTAL)}
 
 e = html.escape
 
@@ -326,12 +326,12 @@ def gsap_js(caps):
     # b7
     a('tl.fromTo("#loop", { opacity: 0, scale: 0.85, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" }, 51.3);')
     a('tl.fromTo("#loopg", { rotation: 0, svgOrigin: "300 300" }, { rotation: 300, svgOrigin: "300 300", duration: 4.2, ease: "none" }, 51.3);')
-    a('tl.to("#loop", { opacity: 0, duration: 0.3 }, 55.5);')
+    a('tl.to("#loop", { opacity: 0, duration: 0.3 }, 55.75);')
     for i in range(5):
-        pop(f"#rc{i}", 51.45 + 0.12 * i, 55.5, fromY=24)
+        pop(f"#rc{i}", 51.45 + 0.12 * i, 55.75, fromY=24)
     # b8
-    pop("#okbadge", 56.3, None, sc=0.4)
-    pop("#url", 56.6, None, fromY=30)
+    pop("#okbadge", 56.55, None, sc=0.4)
+    pop("#url", 56.85, None, fromY=30)
     a('window.__timelines["main"] = tl;')
     return "\n".join(L)
 
@@ -495,9 +495,9 @@ def audio_tags():
     add("voice", 0.0, 1.0, "voice", 2)
     for _, t, *_ in BEATS[1:]:
         add("click", t, 0.5)
-    for t in (0.2, 14.8, 20.35, 27.25, 29.5, 36.7, 39.85, 44.8, 53.0, 55.8):
+    for t in (0.2, 14.8, 20.35, 27.25, 29.5, 36.7, 39.85, 44.8, 53.28, 56.05):
         add("pop", t, 0.55, track=4)
-    for t in (0.9, 6.85, 9.6, 18.15, 18.3, 18.45, 45.75, 49.85, 56.3):
+    for t in (0.9, 6.85, 9.6, 18.15, 18.3, 18.45, 45.75, 49.85, 56.55):
         add("pop", t, 0.35, track=5)
     add("thump", 13.2, 0.6, track=5)
     add("heartbeat4", HB[0] - 0.02, 0.55, track=6)
@@ -506,7 +506,7 @@ def audio_tags():
     add("ring", 40.35, 0.5, track=6)
     for i in range(PRESS_N):
         add("thump", PRESS0 + i * PRESS_DT, 0.22, track=7)
-    add("chime", 56.3, 0.5, track=6)
+    add("chime", 56.55, 0.5, track=6)
     return "\n  ".join(tags)
 
 

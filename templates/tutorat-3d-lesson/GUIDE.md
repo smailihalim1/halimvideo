@@ -29,7 +29,9 @@ flatline when it stops, phone ring on « 14 », soft thump per compression, chim
 Credit CC BY sounds in the post (heartbeat: urupin). Master −14 LUFS, ≤ −1 dBTP.
 
 ## Edit
-Cut long silences; when the user re-says a line, keep the corrected take and cut the first one.
+Cut long silences; when the user re-says a line, keep the corrected take and cut the first one. Cut at the word's real end
+(check the loudness envelope, not Whisper's word end: it clipped «يوصل»), 30 ms fades, and bridge with ~0.15 s of the
+user's own room tone, never digital silence.
 
 ## Make a new one
 1. `npx hyperframes init <project>/app`; copy `fonts/` to app/assets/fonts and `sfx/` to app/assets/sfx (or run prep_sfx.py).
