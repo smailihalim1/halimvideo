@@ -13,25 +13,31 @@ You need Claude Code (desktop app or CLI) and about 15 minutes.
 
 Keep a few GB free on the drive where videos will be made (Demucs / Whisper models download ~3 GB the first time).
 
-## 2. Put the plugin somewhere permanent
-Unzip `halimvideo-<version>.zip` to a folder you won't move, e.g. `C:\Tools\halimvideo` (or `~/Tools/halimvideo`).
-
-## 3. Register it in Claude Code
-**CLI** (in a terminal):
+## 2. Add the plugin to Claude Code
+**From GitHub (recommended)**, in a terminal:
 ```
-claude plugin marketplace add C:\Tools\halimvideo
+claude plugin marketplace add smailihalim1/halimvideo
 claude plugin install halimvideo@halimvideo-marketplace
 ```
+To get updates later: `claude plugin marketplace update halimvideo-marketplace`.
+
 **Desktop app without the CLI**: open `~/.claude/settings.json` (create it if missing) and add, keeping anything already there:
 ```json
 {
   "extraKnownMarketplaces": {
-    "halimvideo-marketplace": { "source": { "source": "directory", "path": "C:\\Tools\\halimvideo" } }
+    "halimvideo-marketplace": { "source": { "source": "github", "repo": "smailihalim1/halimvideo" } }
   },
   "enabledPlugins": { "halimvideo@halimvideo-marketplace": true }
 }
 ```
-Start a NEW Claude Code session: the `/reel-…` commands appear.
+
+**From a zip (offline)**: unzip `halimvideo-<version>.zip` to a folder you won't move, e.g. `C:\Tools\halimvideo`
+(or `~/Tools/halimvideo`), then run `claude plugin marketplace add C:\Tools\halimvideo` and the same
+`claude plugin install` line as above. In `settings.json` use
+`{ "source": "directory", "path": "C:\\Tools\\halimvideo" }` as the source instead.
+
+## 3. Start a new session
+Start a NEW Claude Code session: the `/hv-…` commands appear (`/hv-setup`, `/hv-brand`, `/hv-new`, …).
 
 ## 4. Set it up (in Claude Code)
 1. `/hv-setup`: installs the `halimvideo` Python package (Whisper + Demucs included), checks every tool and asks where
