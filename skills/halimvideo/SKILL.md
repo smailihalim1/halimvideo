@@ -38,9 +38,8 @@ Work is organised as **client → series → style** in `${CLAUDE_PLUGIN_ROOT}/c
 Then: `python -m halimvideo new <name> --type <type> --style <style> --brand <brand> --raw <file> --script <file>`.
 
 ## 2. Pipeline (stage skills, in order)
-stage-ingest → stage-voice → stage-transcribe → **plan the beats** (shots.json) → stage-captions (plan) →
-stage-cut (media) → stage-assets → stage-motion-graphics → stage-build → stage-sound → stage-render-qa.
-Record every user choice: `python -m halimvideo choose --project <p> <key> <value> --why "..."`.
+Run the steps in `references/pipeline.md`: the one stage list every type recipe uses (the recipes only add their
+differences). Record every user choice: `python -m halimvideo choose --project <p> <key> <value> --why "..."`.
 
 ## 3. The three checkpoints (stop and wait for the user each time)
 1. **Plan & assets**: the beat sheet (line → shot kind → asset / figure), what the user must supply vs what you will

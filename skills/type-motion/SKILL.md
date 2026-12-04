@@ -5,6 +5,9 @@ description: Recipe for a graphics-only explainer (no footage, no face) - apps, 
 
 # Motion-graphics explainer
 
+Run the shared stage list in `${CLAUDE_PLUGIN_ROOT}/skills/halimvideo/references/pipeline.md`. The points below are
+what changes for a graphics-only explainer.
+
 1. Voice: the user's recording (preferred) or none (music + text). Script → only the key words go on screen
    (kinetic headline, 2-8 words): write the shortened chunks in `work/chunks.json`.
 2. Beat sheet = a list of graphics, one every 1.5-2.5 s: `mg` figures (steps, counter, compare, timeline, loop, pie,

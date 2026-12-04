@@ -5,7 +5,8 @@ description: Recipe for a voiceover reel with no face on screen - voice over pho
 
 # Voiceover reel
 
-Same pipeline as `type-talking-head` without face shots. Differences:
+Run the shared stage list in `${CLAUDE_PLUGIN_ROOT}/skills/halimvideo/references/pipeline.md`, with no face shots.
+Differences:
 
 1. Source = an audio file (or the audio of a video). If there is only a script, ask whether they will record it;
    generated voices only on request (media-use / HeyGen) and say so in DECISIONS.md.
